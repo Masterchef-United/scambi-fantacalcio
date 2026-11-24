@@ -5,21 +5,21 @@
       "nome": "Mandas",
       "squadra": "Lazio",
       "ruolo": "P",
-      "quot": 17
+      "quot": 18
     },
     {
       "id": "Svilar-3",
       "nome": "Svilar",
       "squadra": "Roma",
       "ruolo": "P",
-      "quot": 15
+      "quot": 16
     },
     {
       "id": "Butez-4",
       "nome": "Butez",
       "squadra": "Como",
       "ruolo": "P",
-      "quot": 14
+      "quot": 15
     },
     {
       "id": "Maignan-5",
@@ -29,37 +29,37 @@
       "quot": 14
     },
     {
-      "id": "Caprile-6",
+      "id": "Vicario-6",
+      "nome": "Vicario",
+      "squadra": "Juventus",
+      "ruolo": "P",
+      "quot": 14
+    },
+    {
+      "id": "Caprile-7",
       "nome": "Caprile",
       "squadra": "Cagliari",
       "ruolo": "P",
       "quot": 13
     },
     {
-      "id": "Palmisani-7",
-      "nome": "Palmisani",
-      "squadra": "Frosinone",
-      "ruolo": "P",
-      "quot": 13
-    },
-    {
-      "id": "Vicario-8",
-      "nome": "Vicario",
-      "squadra": "Juventus",
-      "ruolo": "P",
-      "quot": 13
-    },
-    {
-      "id": "Carnesecchi-9",
+      "id": "Carnesecchi-8",
       "nome": "Carnesecchi",
       "squadra": "Atalanta",
       "ruolo": "P",
       "quot": 12
     },
     {
-      "id": "Skorupski-10",
+      "id": "Skorupski-9",
       "nome": "Skorupski",
       "squadra": "Bologna",
+      "ruolo": "P",
+      "quot": 12
+    },
+    {
+      "id": "Palmisani-10",
+      "nome": "Palmisani",
+      "squadra": "Frosinone",
       "ruolo": "P",
       "quot": 11
     },
@@ -68,42 +68,42 @@
       "nome": "Bijlow",
       "squadra": "Genoa",
       "ruolo": "P",
-      "quot": 10
+      "quot": 11
     },
     {
-      "id": "Martinez Jo.-12",
-      "nome": "Martinez Jo.",
-      "squadra": "Inter",
-      "ruolo": "P",
-      "quot": 10
-    },
-    {
-      "id": "Stankovic F.-13",
-      "nome": "Stankovic F.",
-      "squadra": "Venezia",
-      "ruolo": "P",
-      "quot": 10
-    },
-    {
-      "id": "Meret-14",
-      "nome": "Meret",
-      "squadra": "Napoli",
-      "ruolo": "P",
-      "quot": 9
-    },
-    {
-      "id": "Milinkovic-Savic V.-15",
+      "id": "Milinkovic-Savic V.-12",
       "nome": "Milinkovic-Savic V.",
       "squadra": "Napoli",
       "ruolo": "P",
+      "quot": 10
+    },
+    {
+      "id": "Perri-13",
+      "nome": "Perri",
+      "squadra": "Torino",
+      "ruolo": "P",
+      "quot": 10
+    },
+    {
+      "id": "Martinez Jo.-14",
+      "nome": "Martinez Jo.",
+      "squadra": "Inter",
+      "ruolo": "P",
       "quot": 9
+    },
+    {
+      "id": "Meret-15",
+      "nome": "Meret",
+      "squadra": "Napoli",
+      "ruolo": "P",
+      "quot": 8
     },
     {
       "id": "Daffara-16",
       "nome": "Daffara",
       "squadra": "Parma",
       "ruolo": "P",
-      "quot": 9
+      "quot": 8
     },
     {
       "id": "Gollini-17",
@@ -113,9 +113,9 @@
       "quot": 8
     },
     {
-      "id": "Perri-18",
-      "nome": "Perri",
-      "squadra": "Torino",
+      "id": "Stankovic F.-18",
+      "nome": "Stankovic F.",
+      "squadra": "Venezia",
       "ruolo": "P",
       "quot": 8
     },
@@ -127,72 +127,72 @@
       "quot": 7
     },
     {
-      "id": "Tornqvist-20",
-      "nome": "Tornqvist",
-      "squadra": "Monza",
-      "ruolo": "P",
-      "quot": 6
-    },
-    {
-      "id": "De Gea-21",
-      "nome": "De Gea",
-      "squadra": "Fiorentina",
-      "ruolo": "P",
-      "quot": 6
-    },
-    {
-      "id": "Falcone-22",
-      "nome": "Falcone",
-      "squadra": "Lecce",
-      "ruolo": "P",
-      "quot": 6
-    },
-    {
-      "id": "Okoye-23",
+      "id": "Okoye-20",
       "nome": "Okoye",
       "squadra": "Udinese",
       "ruolo": "P",
       "quot": 6
     },
     {
+      "id": "Tornqvist-21",
+      "nome": "Tornqvist",
+      "squadra": "Monza",
+      "ruolo": "P",
+      "quot": 5
+    },
+    {
+      "id": "De Gea-22",
+      "nome": "De Gea",
+      "squadra": "Fiorentina",
+      "ruolo": "P",
+      "quot": 5
+    },
+    {
+      "id": "Falcone-23",
+      "nome": "Falcone",
+      "squadra": "Lecce",
+      "ruolo": "P",
+      "quot": 5
+    },
+    {
       "id": "Corvi-24",
       "nome": "Corvi",
       "squadra": "Parma",
       "ruolo": "P",
-      "quot": 5
+      "quot": 4
     },
     {
       "id": "Provedel-25",
       "nome": "Provedel",
       "squadra": "Inter",
       "ruolo": "P",
-      "quot": 4
+      "quot": 3
     },
     {
-      "id": "Muric-26",
+      "id": "Thiam-26",
+      "nome": "Thiam",
+      "squadra": "Monza",
+      "ruolo": "P",
+      "quot": 3
+    },
+    {
+      "id": "Muric-27",
       "nome": "Muric",
       "squadra": "Sassuolo",
       "ruolo": "P",
       "quot": 3
     },
     {
-      "id": "Turati-27",
+      "id": "Turati-28",
       "nome": "Turati",
       "squadra": "Sassuolo",
       "ruolo": "P",
       "quot": 3
     },
     {
-      "id": "Pessina Mas.-28",
+      "id": "Pessina Mas.-29",
       "nome": "Pessina Mas.",
       "squadra": "Bologna",
-      "ruolo": "P",
-      "quot": 2
-    },
-    {
-      "id": "Thiam-29",
-      "nome": "Thiam",
-      "squadra": "Monza",
       "ruolo": "P",
       "quot": 2
     },
@@ -463,25 +463,25 @@
       "quot": 22
     },
     {
-      "id": "Bremer-68",
+      "id": "Ramon-68",
+      "nome": "Ramon",
+      "squadra": "Como",
+      "ruolo": "D",
+      "quot": 20
+    },
+    {
+      "id": "Wesley-69",
+      "nome": "Wesley",
+      "squadra": "Roma",
+      "ruolo": "D",
+      "quot": 20
+    },
+    {
+      "id": "Bremer-70",
       "nome": "Bremer",
       "squadra": "Juventus",
       "ruolo": "D",
       "quot": 19
-    },
-    {
-      "id": "Ramon-69",
-      "nome": "Ramon",
-      "squadra": "Como",
-      "ruolo": "D",
-      "quot": 18
-    },
-    {
-      "id": "Wesley-70",
-      "nome": "Wesley",
-      "squadra": "Roma",
-      "ruolo": "D",
-      "quot": 18
     },
     {
       "id": "Miranda J.-71",
@@ -491,9 +491,9 @@
       "quot": 17
     },
     {
-      "id": "Jimenez A.-72",
-      "nome": "Jimenez A.",
-      "squadra": "Fiorentina",
+      "id": "Kaiki-72",
+      "nome": "Kaiki",
+      "squadra": "Como",
       "ruolo": "D",
       "quot": 16
     },
@@ -519,51 +519,51 @@
       "quot": 16
     },
     {
-      "id": "Kaiki-76",
-      "nome": "Kaiki",
-      "squadra": "Como",
-      "ruolo": "D",
-      "quot": 15
-    },
-    {
-      "id": "Hermoso-77",
+      "id": "Hermoso-76",
       "nome": "Hermoso",
       "squadra": "Roma",
       "ruolo": "D",
+      "quot": 16
+    },
+    {
+      "id": "Jimenez A.-77",
+      "nome": "Jimenez A.",
+      "squadra": "Fiorentina",
+      "ruolo": "D",
       "quot": 15
     },
     {
-      "id": "Molina N.-78",
+      "id": "Hainaut-78",
+      "nome": "Hainaut",
+      "squadra": "Venezia",
+      "ruolo": "D",
+      "quot": 15
+    },
+    {
+      "id": "Molina N.-79",
       "nome": "Molina N.",
       "squadra": "Roma",
       "ruolo": "D",
       "quot": 15
     },
     {
-      "id": "Bisseck-79",
+      "id": "Bisseck-80",
       "nome": "Bisseck",
       "squadra": "Inter",
       "ruolo": "D",
       "quot": 14
     },
     {
-      "id": "Mangas-80",
+      "id": "Mangas-81",
       "nome": "Mangas",
       "squadra": "Monza",
       "ruolo": "D",
       "quot": 14
     },
     {
-      "id": "Kamara H.-81",
+      "id": "Kamara H.-82",
       "nome": "Kamara H.",
       "squadra": "Udinese",
-      "ruolo": "D",
-      "quot": 14
-    },
-    {
-      "id": "Hainaut-82",
-      "nome": "Hainaut",
-      "squadra": "Venezia",
       "ruolo": "D",
       "quot": 14
     },
@@ -572,63 +572,63 @@
       "nome": "Balerdi",
       "squadra": "Roma",
       "ruolo": "D",
-      "quot": 13
+      "quot": 14
     },
     {
       "id": "Belghali-84",
       "nome": "Belghali",
       "squadra": "Torino",
       "ruolo": "D",
-      "quot": 13
+      "quot": 14
     },
     {
-      "id": "Bracaglia-85",
-      "nome": "Bracaglia",
-      "squadra": "Frosinone",
-      "ruolo": "D",
-      "quot": 12
-    },
-    {
-      "id": "Oyono A.-86",
-      "nome": "Oyono A.",
-      "squadra": "Frosinone",
-      "ruolo": "D",
-      "quot": 12
-    },
-    {
-      "id": "Bastoni-87",
-      "nome": "Bastoni",
-      "squadra": "Inter",
-      "ruolo": "D",
-      "quot": 12
-    },
-    {
-      "id": "Tiago Gabriel-88",
+      "id": "Tiago Gabriel-85",
       "nome": "Tiago Gabriel",
       "squadra": "Lecce",
       "ruolo": "D",
       "quot": 12
     },
     {
-      "id": "Rrahmani-89",
+      "id": "Rrahmani-86",
       "nome": "Rrahmani",
       "squadra": "Napoli",
       "ruolo": "D",
       "quot": 12
     },
     {
-      "id": "Mancini-90",
+      "id": "Mancini-87",
       "nome": "Mancini",
       "squadra": "Roma",
       "ruolo": "D",
       "quot": 12
     },
     {
-      "id": "Ndicka-91",
+      "id": "Ndicka-88",
       "nome": "Ndicka",
       "squadra": "Roma",
       "ruolo": "D",
       "quot": 12
+    },
+    {
+      "id": "Casale-89",
+      "nome": "Casale",
+      "squadra": "Bologna",
+      "ruolo": "D",
+      "quot": 11
+    },
+    {
+      "id": "Bracaglia-90",
+      "nome": "Bracaglia",
+      "squadra": "Frosinone",
+      "ruolo": "D",
+      "quot": 11
+    },
+    {
+      "id": "Oyono A.-91",
+      "nome": "Oyono A.",
+      "squadra": "Frosinone",
+      "ruolo": "D",
+      "quot": 11
     },
     {
       "id": "Akanji-92",
@@ -638,163 +638,163 @@
       "quot": 11
     },
     {
-      "id": "Pavlovic-93",
+      "id": "Bastoni-93",
+      "nome": "Bastoni",
+      "squadra": "Inter",
+      "ruolo": "D",
+      "quot": 11
+    },
+    {
+      "id": "Pavlovic-94",
       "nome": "Pavlovic",
       "squadra": "Milan",
       "ruolo": "D",
       "quot": 11
     },
     {
-      "id": "Di Lorenzo-94",
+      "id": "Di Lorenzo-95",
       "nome": "Di Lorenzo",
       "squadra": "Napoli",
       "ruolo": "D",
       "quot": 11
     },
     {
-      "id": "Casale-95",
-      "nome": "Casale",
+      "id": "Couto-96",
+      "nome": "Couto",
+      "squadra": "Como",
+      "ruolo": "D",
+      "quot": 11
+    },
+    {
+      "id": "Goglichidze-97",
+      "nome": "Goglichidze",
+      "squadra": "Monza",
+      "ruolo": "D",
+      "quot": 11
+    },
+    {
+      "id": "Zortea-98",
+      "nome": "Zortea",
       "squadra": "Bologna",
       "ruolo": "D",
       "quot": 10
     },
     {
-      "id": "Kalulu-96",
-      "nome": "Kalulu",
-      "squadra": "Juventus",
-      "ruolo": "D",
-      "quot": 10
-    },
-    {
-      "id": "Floriani Mussolini-97",
+      "id": "Floriani Mussolini-99",
       "nome": "Floriani Mussolini",
       "squadra": "Lazio",
       "ruolo": "D",
       "quot": 10
     },
     {
-      "id": "Doig-98",
+      "id": "Doig-100",
       "nome": "Doig",
       "squadra": "Sassuolo",
       "ruolo": "D",
       "quot": 10
     },
     {
-      "id": "Comuzzo-99",
+      "id": "Coco-101",
+      "nome": "Coco",
+      "squadra": "Torino",
+      "ruolo": "D",
+      "quot": 10
+    },
+    {
+      "id": "Comuzzo-102",
       "nome": "Comuzzo",
       "squadra": "Torino",
       "ruolo": "D",
       "quot": 10
     },
     {
-      "id": "Goglichidze-100",
-      "nome": "Goglichidze",
-      "squadra": "Monza",
+      "id": "Lulli-103",
+      "nome": "Lulli",
+      "squadra": "Roma",
       "ruolo": "D",
       "quot": 10
     },
     {
-      "id": "Calvani-101",
-      "nome": "Calvani",
-      "squadra": "Frosinone",
+      "id": "Theate-104",
+      "nome": "Theate",
+      "squadra": "Bologna",
+      "ruolo": "D",
+      "quot": 10
+    },
+    {
+      "id": "Gatti-105",
+      "nome": "Gatti",
+      "squadra": "Juventus",
       "ruolo": "D",
       "quot": 9
     },
     {
-      "id": "Provstgaard-102",
+      "id": "Kalulu-106",
+      "nome": "Kalulu",
+      "squadra": "Juventus",
+      "ruolo": "D",
+      "quot": 9
+    },
+    {
+      "id": "Provstgaard-107",
       "nome": "Provstgaard",
       "squadra": "Lazio",
       "ruolo": "D",
       "quot": 9
     },
     {
-      "id": "Coco-103",
-      "nome": "Coco",
-      "squadra": "Torino",
+      "id": "Kouadio-108",
+      "nome": "Kouadio",
+      "squadra": "Monza",
       "ruolo": "D",
       "quot": 9
     },
     {
-      "id": "Abankwah-104",
+      "id": "Abankwah-109",
       "nome": "Abankwah",
       "squadra": "Udinese",
       "ruolo": "D",
       "quot": 9
     },
     {
-      "id": "Couto-105",
-      "nome": "Couto",
-      "squadra": "Como",
+      "id": "Ehizibue-110",
+      "nome": "Ehizibue",
+      "squadra": "Genoa",
       "ruolo": "D",
       "quot": 9
     },
     {
-      "id": "Theate-106",
-      "nome": "Theate",
-      "squadra": "Bologna",
-      "ruolo": "D",
-      "quot": 9
-    },
-    {
-      "id": "Alaba-107",
-      "nome": "Alaba",
-      "squadra": "Udinese",
-      "ruolo": "D",
-      "quot": 9
-    },
-    {
-      "id": "Kempf-108",
+      "id": "Kempf-111",
       "nome": "Kempf",
       "squadra": "Como",
       "ruolo": "D",
       "quot": 8
     },
     {
-      "id": "Valle-109",
-      "nome": "Valle",
-      "squadra": "Como",
-      "ruolo": "D",
-      "quot": 8
-    },
-    {
-      "id": "Ostigard-110",
+      "id": "Ostigard-112",
       "nome": "Ostigard",
       "squadra": "Genoa",
       "ruolo": "D",
       "quot": 8
     },
     {
-      "id": "Gatti-111",
-      "nome": "Gatti",
-      "squadra": "Juventus",
+      "id": "Doekhi-113",
+      "nome": "Doekhi",
+      "squadra": "Lazio",
       "ruolo": "D",
       "quot": 8
     },
     {
-      "id": "Pedraza-112",
+      "id": "Pedraza-114",
       "nome": "Pedraza",
       "squadra": "Lazio",
       "ruolo": "D",
       "quot": 8
     },
     {
-      "id": "Veiga D.-113",
-      "nome": "Veiga D.",
-      "squadra": "Lecce",
-      "ruolo": "D",
-      "quot": 8
-    },
-    {
-      "id": "Gallo-114",
-      "nome": "Gallo",
-      "squadra": "Lecce",
-      "ruolo": "D",
-      "quot": 8
-    },
-    {
-      "id": "Kouadio-115",
-      "nome": "Kouadio",
-      "squadra": "Monza",
+      "id": "De Winter-115",
+      "nome": "De Winter",
+      "squadra": "Milan",
       "ruolo": "D",
       "quot": 8
     },
@@ -806,16 +806,16 @@
       "quot": 8
     },
     {
-      "id": "Valeri-117",
-      "nome": "Valeri",
-      "squadra": "Parma",
+      "id": "Ghilardi-117",
+      "nome": "Ghilardi",
+      "squadra": "Roma",
       "ruolo": "D",
       "quot": 8
     },
     {
-      "id": "Ghilardi-118",
-      "nome": "Ghilardi",
-      "squadra": "Roma",
+      "id": "Ismajli-118",
+      "nome": "Ismajli",
+      "squadra": "Torino",
       "ruolo": "D",
       "quot": 8
     },
@@ -827,162 +827,162 @@
       "quot": 8
     },
     {
-      "id": "Chalobah T.-120",
-      "nome": "Chalobah T.",
+      "id": "Terzic-120",
+      "nome": "Terzic",
+      "squadra": "Frosinone",
+      "ruolo": "D",
+      "quot": 8
+    },
+    {
+      "id": "Alaba-121",
+      "nome": "Alaba",
+      "squadra": "Udinese",
+      "ruolo": "D",
+      "quot": 8
+    },
+    {
+      "id": "Valle-122",
+      "nome": "Valle",
       "squadra": "Como",
       "ruolo": "D",
-      "quot": 8
-    },
-    {
-      "id": "Spence-121",
-      "nome": "Spence",
-      "squadra": "Inter",
-      "ruolo": "D",
-      "quot": 8
-    },
-    {
-      "id": "Leysen F.-122",
-      "nome": "Leysen F.",
-      "squadra": "Sassuolo",
-      "ruolo": "D",
-      "quot": 8
-    },
-    {
-      "id": "Lulli-123",
-      "nome": "Lulli",
-      "squadra": "Roma",
-      "ruolo": "D",
-      "quot": 8
-    },
-    {
-      "id": "Ehizibue-124",
-      "nome": "Ehizibue",
-      "squadra": "Genoa",
-      "ruolo": "D",
-      "quot": 8
-    },
-    {
-      "id": "Scalvini-125",
-      "nome": "Scalvini",
-      "squadra": "Atalanta",
-      "ruolo": "D",
       "quot": 7
     },
     {
-      "id": "Zortea-126",
-      "nome": "Zortea",
-      "squadra": "Bologna",
-      "ruolo": "D",
-      "quot": 7
-    },
-    {
-      "id": "Zè Pedro-127",
-      "nome": "Zè Pedro",
-      "squadra": "Cagliari",
-      "ruolo": "D",
-      "quot": 7
-    },
-    {
-      "id": "Joao Mario-128",
+      "id": "Joao Mario-123",
       "nome": "Joao Mario",
       "squadra": "Fiorentina",
       "ruolo": "D",
       "quot": 7
     },
     {
-      "id": "Monterisi-129",
-      "nome": "Monterisi",
+      "id": "Calvani-124",
+      "nome": "Calvani",
       "squadra": "Frosinone",
       "ruolo": "D",
       "quot": 7
     },
     {
-      "id": "Doekhi-130",
-      "nome": "Doekhi",
-      "squadra": "Lazio",
+      "id": "Vasquez-125",
+      "nome": "Vasquez",
+      "squadra": "Genoa",
       "ruolo": "D",
       "quot": 7
     },
     {
-      "id": "Tomori-131",
+      "id": "Cabal-126",
+      "nome": "Cabal",
+      "squadra": "Juventus",
+      "ruolo": "D",
+      "quot": 7
+    },
+    {
+      "id": "Veiga D.-127",
+      "nome": "Veiga D.",
+      "squadra": "Lecce",
+      "ruolo": "D",
+      "quot": 7
+    },
+    {
+      "id": "Gallo-128",
+      "nome": "Gallo",
+      "squadra": "Lecce",
+      "ruolo": "D",
+      "quot": 7
+    },
+    {
+      "id": "Tomori-129",
       "nome": "Tomori",
       "squadra": "Milan",
       "ruolo": "D",
       "quot": 7
     },
     {
-      "id": "De Winter-132",
-      "nome": "De Winter",
-      "squadra": "Milan",
+      "id": "Valeri-130",
+      "nome": "Valeri",
+      "squadra": "Parma",
       "ruolo": "D",
       "quot": 7
     },
     {
-      "id": "Ismajli-133",
-      "nome": "Ismajli",
-      "squadra": "Torino",
+      "id": "Chalobah T.-131",
+      "nome": "Chalobah T.",
+      "squadra": "Como",
       "ruolo": "D",
       "quot": 7
     },
     {
-      "id": "Terzic-134",
-      "nome": "Terzic",
-      "squadra": "Frosinone",
+      "id": "Spence-132",
+      "nome": "Spence",
+      "squadra": "Inter",
       "ruolo": "D",
       "quot": 7
     },
     {
-      "id": "Kolasinac-135",
-      "nome": "Kolasinac",
+      "id": "Leysen F.-133",
+      "nome": "Leysen F.",
+      "squadra": "Sassuolo",
+      "ruolo": "D",
+      "quot": 7
+    },
+    {
+      "id": "Scalvini-134",
+      "nome": "Scalvini",
       "squadra": "Atalanta",
       "ruolo": "D",
       "quot": 6
     },
     {
-      "id": "Lucumì-136",
-      "nome": "Lucumì",
-      "squadra": "Juventus",
-      "ruolo": "D",
-      "quot": 6
-    },
-    {
-      "id": "Mina-137",
+      "id": "Mina-135",
       "nome": "Mina",
       "squadra": "Cagliari",
       "ruolo": "D",
       "quot": 6
     },
     {
-      "id": "Pongracic-138",
+      "id": "Zè Pedro-136",
+      "nome": "Zè Pedro",
+      "squadra": "Cagliari",
+      "ruolo": "D",
+      "quot": 6
+    },
+    {
+      "id": "Pongracic-137",
       "nome": "Pongracic",
       "squadra": "Fiorentina",
       "ruolo": "D",
       "quot": 6
     },
     {
-      "id": "Vasquez-139",
-      "nome": "Vasquez",
-      "squadra": "Genoa",
+      "id": "Monterisi-138",
+      "nome": "Monterisi",
+      "squadra": "Frosinone",
       "ruolo": "D",
       "quot": 6
     },
     {
-      "id": "Stones-140",
+      "id": "Stones-139",
       "nome": "Stones",
       "squadra": "Inter",
       "ruolo": "D",
       "quot": 6
     },
     {
-      "id": "Celik-141",
+      "id": "Celik-140",
       "nome": "Celik",
       "squadra": "Juventus",
       "ruolo": "D",
       "quot": 6
     },
     {
-      "id": "Marin R.-142",
+      "id": "Marin R.-141",
       "nome": "Marin R.",
+      "squadra": "Napoli",
+      "ruolo": "D",
+      "quot": 6
+    },
+    {
+      "id": "Olivera-142",
+      "nome": "Olivera",
       "squadra": "Napoli",
       "ruolo": "D",
       "quot": 6
@@ -995,53 +995,53 @@
       "quot": 6
     },
     {
-      "id": "Mazzocchi-144",
-      "nome": "Mazzocchi",
-      "squadra": "Venezia",
-      "ruolo": "D",
-      "quot": 6
-    },
-    {
-      "id": "Delprato-145",
+      "id": "Delprato-144",
       "nome": "Delprato",
       "squadra": "Parma",
       "ruolo": "D",
       "quot": 6
     },
     {
-      "id": "Palma-146",
+      "id": "Palma-145",
       "nome": "Palma",
       "squadra": "Udinese",
       "ruolo": "D",
       "quot": 6
     },
     {
-      "id": "Sagrado-147",
-      "nome": "Sagrado",
-      "squadra": "Venezia",
-      "ruolo": "D",
-      "quot": 6
-    },
-    {
-      "id": "Odenthal-148",
+      "id": "Odenthal-146",
       "nome": "Odenthal",
       "squadra": "Sassuolo",
       "ruolo": "D",
       "quot": 6
     },
     {
-      "id": "Sutalo J.-149",
+      "id": "Sutalo J.-147",
       "nome": "Sutalo J.",
       "squadra": "Lazio",
       "ruolo": "D",
       "quot": 6
     },
     {
-      "id": "Leite-150",
+      "id": "Leite-148",
       "nome": "Leite",
       "squadra": "Lazio",
       "ruolo": "D",
       "quot": 6
+    },
+    {
+      "id": "Darmian-149",
+      "nome": "Darmian",
+      "squadra": "Bologna",
+      "ruolo": "D",
+      "quot": 6
+    },
+    {
+      "id": "Kolasinac-150",
+      "nome": "Kolasinac",
+      "squadra": "Atalanta",
+      "ruolo": "D",
+      "quot": 5
     },
     {
       "id": "Bellanova-151",
@@ -1058,296 +1058,296 @@
       "quot": 5
     },
     {
-      "id": "Helland-153",
+      "id": "Lucumì-153",
+      "nome": "Lucumì",
+      "squadra": "Juventus",
+      "ruolo": "D",
+      "quot": 5
+    },
+    {
+      "id": "Helland-154",
       "nome": "Helland",
       "squadra": "Bologna",
       "ruolo": "D",
       "quot": 5
     },
     {
-      "id": "Rodriguez Ju.-154",
+      "id": "Rodriguez Ju.-155",
       "nome": "Rodriguez Ju.",
       "squadra": "Cagliari",
       "ruolo": "D",
       "quot": 5
     },
     {
-      "id": "Obert-155",
-      "nome": "Obert",
-      "squadra": "Cagliari",
-      "ruolo": "D",
-      "quot": 5
-    },
-    {
-      "id": "Dragusin-156",
-      "nome": "Dragusin",
-      "squadra": "Fiorentina",
-      "ruolo": "D",
-      "quot": 5
-    },
-    {
-      "id": "Valdepenas-157",
+      "id": "Valdepenas-156",
       "nome": "Valdepenas",
       "squadra": "Fiorentina",
       "ruolo": "D",
       "quot": 5
     },
     {
-      "id": "Dodò-158",
-      "nome": "Dodò",
-      "squadra": "Fiorentina",
-      "ruolo": "D",
-      "quot": 5
-    },
-    {
-      "id": "Marcandalli-159",
+      "id": "Marcandalli-157",
       "nome": "Marcandalli",
       "squadra": "Genoa",
       "ruolo": "D",
       "quot": 5
     },
     {
-      "id": "Cambiaso-160",
+      "id": "Cambiaso-158",
       "nome": "Cambiaso",
       "squadra": "Juventus",
       "ruolo": "D",
       "quot": 5
     },
     {
-      "id": "Siebert-161",
-      "nome": "Siebert",
-      "squadra": "Lecce",
+      "id": "Carboni A.-159",
+      "nome": "Carboni A.",
+      "squadra": "Monza",
       "ruolo": "D",
       "quot": 5
     },
     {
-      "id": "Olivera-162",
-      "nome": "Olivera",
-      "squadra": "Napoli",
+      "id": "Mazzocchi-160",
+      "nome": "Mazzocchi",
+      "squadra": "Venezia",
       "ruolo": "D",
       "quot": 5
     },
     {
-      "id": "Troilo-163",
+      "id": "Troilo-161",
       "nome": "Troilo",
       "squadra": "Parma",
       "ruolo": "D",
       "quot": 5
     },
     {
-      "id": "Comert-164",
+      "id": "Comert-162",
       "nome": "Comert",
       "squadra": "Torino",
       "ruolo": "D",
       "quot": 5
     },
     {
-      "id": "Vojvoda-165",
-      "nome": "Vojvoda",
-      "squadra": "Udinese",
-      "ruolo": "D",
-      "quot": 5
-    },
-    {
-      "id": "Haps-166",
-      "nome": "Haps",
+      "id": "Sagrado-163",
+      "nome": "Sagrado",
       "squadra": "Venezia",
       "ruolo": "D",
       "quot": 5
     },
     {
-      "id": "Favasuli-167",
+      "id": "Favasuli-164",
       "nome": "Favasuli",
       "squadra": "Napoli",
       "ruolo": "D",
       "quot": 5
     },
     {
-      "id": "Fortini-168",
+      "id": "Fortini-165",
       "nome": "Fortini",
       "squadra": "Torino",
       "ruolo": "D",
       "quot": 5
     },
     {
-      "id": "Cinquegrano-169",
+      "id": "Cinquegrano-166",
       "nome": "Cinquegrano",
       "squadra": "Sassuolo",
       "ruolo": "D",
       "quot": 5
     },
     {
-      "id": "Juan Jesus-170",
-      "nome": "Juan Jesus",
-      "squadra": "Venezia",
-      "ruolo": "D",
-      "quot": 5
-    },
-    {
-      "id": "Diego Carlos-171",
-      "nome": "Diego Carlos",
-      "squadra": "Parma",
-      "ruolo": "D",
-      "quot": 5
-    },
-    {
-      "id": "Darmian-172",
-      "nome": "Darmian",
-      "squadra": "Bologna",
-      "ruolo": "D",
-      "quot": 5
-    },
-    {
-      "id": "Bernasconi-173",
+      "id": "Bernasconi-167",
       "nome": "Bernasconi",
       "squadra": "Atalanta",
       "ruolo": "D",
       "quot": 4
     },
     {
-      "id": "Heggem-174",
+      "id": "Heggem-168",
       "nome": "Heggem",
       "squadra": "Bologna",
       "ruolo": "D",
       "quot": 4
     },
     {
-      "id": "Holm-175",
+      "id": "Holm-169",
       "nome": "Holm",
       "squadra": "Bologna",
       "ruolo": "D",
       "quot": 4
     },
     {
-      "id": "Kofler-176",
+      "id": "Kofler-170",
       "nome": "Kofler",
       "squadra": "Cagliari",
       "ruolo": "D",
       "quot": 4
     },
     {
-      "id": "Smolcic I.-177",
+      "id": "Obert-171",
+      "nome": "Obert",
+      "squadra": "Cagliari",
+      "ruolo": "D",
+      "quot": 4
+    },
+    {
+      "id": "Smolcic I.-172",
       "nome": "Smolcic I.",
       "squadra": "Como",
       "ruolo": "D",
       "quot": 4
     },
     {
-      "id": "Viery-178",
+      "id": "Dragusin-173",
+      "nome": "Dragusin",
+      "squadra": "Fiorentina",
+      "ruolo": "D",
+      "quot": 4
+    },
+    {
+      "id": "Viery-174",
       "nome": "Viery",
       "squadra": "Fiorentina",
       "ruolo": "D",
       "quot": 4
     },
     {
-      "id": "Cittadini-179",
+      "id": "Dodò-175",
+      "nome": "Dodò",
+      "squadra": "Fiorentina",
+      "ruolo": "D",
+      "quot": 4
+    },
+    {
+      "id": "Cittadini-176",
       "nome": "Cittadini",
       "squadra": "Frosinone",
       "ruolo": "D",
       "quot": 4
     },
     {
-      "id": "Cabal-180",
-      "nome": "Cabal",
+      "id": "Kelly L.-177",
+      "nome": "Kelly L.",
       "squadra": "Juventus",
       "ruolo": "D",
       "quot": 4
     },
     {
-      "id": "Gaspar K.-181",
-      "nome": "Gaspar K.",
+      "id": "Siebert-178",
+      "nome": "Siebert",
       "squadra": "Lecce",
       "ruolo": "D",
       "quot": 4
     },
     {
-      "id": "Bartesaghi-182",
+      "id": "Diawara S.-179",
+      "nome": "Diawara S.",
+      "squadra": "Milan",
+      "ruolo": "D",
+      "quot": 4
+    },
+    {
+      "id": "Bartesaghi-180",
       "nome": "Bartesaghi",
       "squadra": "Milan",
       "ruolo": "D",
       "quot": 4
     },
     {
-      "id": "Lucchesi-183",
-      "nome": "Lucchesi",
-      "squadra": "Monza",
+      "id": "Estupinan-181",
+      "nome": "Estupinan",
+      "squadra": "Milan",
       "ruolo": "D",
       "quot": 4
     },
     {
-      "id": "Carboni A.-184",
-      "nome": "Carboni A.",
-      "squadra": "Monza",
+      "id": "Beukema-182",
+      "nome": "Beukema",
+      "squadra": "Napoli",
       "ruolo": "D",
       "quot": 4
     },
     {
-      "id": "Bakoune-185",
-      "nome": "Bakoune",
-      "squadra": "Monza",
-      "ruolo": "D",
-      "quot": 4
-    },
-    {
-      "id": "Britschgi-186",
+      "id": "Britschgi-183",
       "nome": "Britschgi",
       "squadra": "Parma",
       "ruolo": "D",
       "quot": 4
     },
     {
-      "id": "Koulierakis-187",
+      "id": "Koulierakis-184",
       "nome": "Koulierakis",
       "squadra": "Roma",
       "ruolo": "D",
       "quot": 4
     },
     {
-      "id": "Idzes-188",
+      "id": "Idzes-185",
       "nome": "Idzes",
       "squadra": "Sassuolo",
       "ruolo": "D",
       "quot": 4
     },
     {
-      "id": "Ebosse-189",
-      "nome": "Ebosse",
+      "id": "Kabasele-186",
+      "nome": "Kabasele",
       "squadra": "Udinese",
       "ruolo": "D",
       "quot": 4
     },
     {
-      "id": "Halhal-190",
-      "nome": "Halhal",
-      "squadra": "Venezia",
+      "id": "Vojvoda-187",
+      "nome": "Vojvoda",
+      "squadra": "Udinese",
       "ruolo": "D",
       "quot": 4
     },
     {
-      "id": "Correia T.-191",
+      "id": "Zanoli-188",
+      "nome": "Zanoli",
+      "squadra": "Udinese",
+      "ruolo": "D",
+      "quot": 4
+    },
+    {
+      "id": "Correia T.-189",
       "nome": "Correia T.",
       "squadra": "Venezia",
       "ruolo": "D",
       "quot": 4
     },
     {
-      "id": "Obrador-192",
+      "id": "Haps-190",
+      "nome": "Haps",
+      "squadra": "Venezia",
+      "ruolo": "D",
+      "quot": 4
+    },
+    {
+      "id": "Obrador-191",
       "nome": "Obrador",
       "squadra": "Sassuolo",
       "ruolo": "D",
       "quot": 4
     },
     {
-      "id": "Badiashile-193",
+      "id": "Badiashile-192",
       "nome": "Badiashile",
       "squadra": "Napoli",
       "ruolo": "D",
       "quot": 4
     },
     {
-      "id": "Dembelè A.-194",
-      "nome": "Dembelè A.",
-      "squadra": "Lecce",
+      "id": "Juan Jesus-193",
+      "nome": "Juan Jesus",
+      "squadra": "Venezia",
+      "ruolo": "D",
+      "quot": 4
+    },
+    {
+      "id": "Diego Carlos-194",
+      "nome": "Diego Carlos",
+      "squadra": "Parma",
       "ruolo": "D",
       "quot": 4
     },
@@ -1366,226 +1366,226 @@
       "quot": 3
     },
     {
-      "id": "Vitik-197",
-      "nome": "Vitik",
-      "squadra": "Bologna",
-      "ruolo": "D",
-      "quot": 3
-    },
-    {
-      "id": "Amey-198",
+      "id": "Amey-197",
       "nome": "Amey",
       "squadra": "Frosinone",
       "ruolo": "D",
       "quot": 3
     },
     {
-      "id": "Mitaj-199",
+      "id": "Mitaj-198",
       "nome": "Mitaj",
       "squadra": "Genoa",
       "ruolo": "D",
       "quot": 3
     },
     {
-      "id": "Pavard-200",
+      "id": "Pavard-199",
       "nome": "Pavard",
       "squadra": "Inter",
       "ruolo": "D",
       "quot": 3
     },
     {
-      "id": "Kelly L.-201",
-      "nome": "Kelly L.",
-      "squadra": "Juventus",
-      "ruolo": "D",
-      "quot": 3
-    },
-    {
-      "id": "Lazzari-202",
+      "id": "Lazzari-200",
       "nome": "Lazzari",
       "squadra": "Lazio",
       "ruolo": "D",
       "quot": 3
     },
     {
-      "id": "Marusic-203",
-      "nome": "Marusic",
-      "squadra": "Lazio",
+      "id": "Gaspar K.-201",
+      "nome": "Gaspar K.",
+      "squadra": "Lecce",
       "ruolo": "D",
       "quot": 3
     },
     {
-      "id": "Gabbia-204",
+      "id": "Gabbia-202",
       "nome": "Gabbia",
       "squadra": "Milan",
       "ruolo": "D",
       "quot": 3
     },
     {
-      "id": "Diawara S.-205",
-      "nome": "Diawara S.",
-      "squadra": "Milan",
+      "id": "Lucchesi-203",
+      "nome": "Lucchesi",
+      "squadra": "Monza",
       "ruolo": "D",
       "quot": 3
     },
     {
-      "id": "Estupinan-206",
-      "nome": "Estupinan",
-      "squadra": "Milan",
+      "id": "Bakoune-204",
+      "nome": "Bakoune",
+      "squadra": "Monza",
       "ruolo": "D",
       "quot": 3
     },
     {
-      "id": "Beukema-207",
-      "nome": "Beukema",
-      "squadra": "Napoli",
-      "ruolo": "D",
-      "quot": 3
-    },
-    {
-      "id": "Buongiorno-208",
-      "nome": "Buongiorno",
-      "squadra": "Napoli",
-      "ruolo": "D",
-      "quot": 3
-    },
-    {
-      "id": "Rensch-209",
+      "id": "Rensch-205",
       "nome": "Rensch",
       "squadra": "Roma",
       "ruolo": "D",
       "quot": 3
     },
     {
-      "id": "Kabasele-210",
-      "nome": "Kabasele",
+      "id": "Ebosse-206",
+      "nome": "Ebosse",
       "squadra": "Udinese",
       "ruolo": "D",
       "quot": 3
     },
     {
-      "id": "Kristensen T.-211",
-      "nome": "Kristensen T.",
-      "squadra": "Atalanta",
-      "ruolo": "D",
-      "quot": 3
-    },
-    {
-      "id": "Bertola-212",
+      "id": "Bertola-207",
       "nome": "Bertola",
       "squadra": "Udinese",
       "ruolo": "D",
       "quot": 3
     },
     {
-      "id": "Zanoli-213",
-      "nome": "Zanoli",
-      "squadra": "Udinese",
-      "ruolo": "D",
-      "quot": 3
-    },
-    {
-      "id": "Moreno M.-214",
-      "nome": "Moreno M.",
+      "id": "Halhal-208",
+      "nome": "Halhal",
       "squadra": "Venezia",
       "ruolo": "D",
       "quot": 3
     },
     {
-      "id": "Drobnic-215",
+      "id": "Drobnic-209",
       "nome": "Drobnic",
       "squadra": "Parma",
       "ruolo": "D",
       "quot": 3
     },
     {
-      "id": "Caleta-Car-216",
+      "id": "Dembelè A.-210",
+      "nome": "Dembelè A.",
+      "squadra": "Lecce",
+      "ruolo": "D",
+      "quot": 3
+    },
+    {
+      "id": "Caleta-Car-211",
       "nome": "Caleta-Car",
       "squadra": "Sassuolo",
       "ruolo": "D",
       "quot": 3
     },
     {
-      "id": "Patterson-217",
+      "id": "Patterson-212",
       "nome": "Patterson",
       "squadra": "Torino",
       "ruolo": "D",
       "quot": 3
     },
     {
-      "id": "Rodriguez R.-218",
+      "id": "Rodriguez R.-213",
       "nome": "Rodriguez R.",
       "squadra": "Torino",
       "ruolo": "D",
       "quot": 3
     },
     {
-      "id": "Kossounou-219",
+      "id": "Kossounou-214",
       "nome": "Kossounou",
       "squadra": "Atalanta",
       "ruolo": "D",
       "quot": 2
     },
     {
-      "id": "De Silvestri-220",
+      "id": "Vitik-215",
+      "nome": "Vitik",
+      "squadra": "Bologna",
+      "ruolo": "D",
+      "quot": 2
+    },
+    {
+      "id": "De Silvestri-216",
       "nome": "De Silvestri",
       "squadra": "Bologna",
       "ruolo": "D",
       "quot": 2
     },
     {
-      "id": "Alhassane-221",
+      "id": "Alhassane-217",
       "nome": "Alhassane",
       "squadra": "Bologna",
       "ruolo": "D",
       "quot": 2
     },
     {
-      "id": "Van Der Brempt-222",
+      "id": "Van Der Brempt-218",
       "nome": "Van Der Brempt",
       "squadra": "Sassuolo",
       "ruolo": "D",
       "quot": 2
     },
     {
-      "id": "Ranieri L.-223",
+      "id": "Ranieri L.-219",
       "nome": "Ranieri L.",
       "squadra": "Fiorentina",
       "ruolo": "D",
       "quot": 2
     },
     {
-      "id": "Otoa-224",
+      "id": "Otoa-220",
       "nome": "Otoa",
       "squadra": "Genoa",
       "ruolo": "D",
       "quot": 2
     },
     {
-      "id": "Sabelli-225",
+      "id": "Sabelli-221",
       "nome": "Sabelli",
       "squadra": "Genoa",
       "ruolo": "D",
       "quot": 2
     },
     {
-      "id": "Ndaba-226",
+      "id": "Marusic-222",
+      "nome": "Marusic",
+      "squadra": "Lazio",
+      "ruolo": "D",
+      "quot": 2
+    },
+    {
+      "id": "Ndaba-223",
       "nome": "Ndaba",
       "squadra": "Lecce",
       "ruolo": "D",
       "quot": 2
     },
     {
-      "id": "Ndiaye-227",
+      "id": "Buongiorno-224",
+      "nome": "Buongiorno",
+      "squadra": "Napoli",
+      "ruolo": "D",
+      "quot": 2
+    },
+    {
+      "id": "Ndiaye-225",
       "nome": "Ndiaye",
       "squadra": "Parma",
       "ruolo": "D",
       "quot": 2
     },
     {
-      "id": "Valenti-228",
+      "id": "Valenti-226",
       "nome": "Valenti",
       "squadra": "Parma",
+      "ruolo": "D",
+      "quot": 2
+    },
+    {
+      "id": "Ziolkowski-227",
+      "nome": "Ziolkowski",
+      "squadra": "Monza",
+      "ruolo": "D",
+      "quot": 2
+    },
+    {
+      "id": "Kristensen T.-228",
+      "nome": "Kristensen T.",
+      "squadra": "Atalanta",
       "ruolo": "D",
       "quot": 2
     },
@@ -1604,30 +1604,30 @@
       "quot": 2
     },
     {
-      "id": "Schingtienne-231",
+      "id": "Moreno M.-231",
+      "nome": "Moreno M.",
+      "squadra": "Venezia",
+      "ruolo": "D",
+      "quot": 2
+    },
+    {
+      "id": "Schingtienne-232",
       "nome": "Schingtienne",
       "squadra": "Venezia",
       "ruolo": "D",
       "quot": 2
     },
     {
-      "id": "Terracciano F.-232",
+      "id": "Terracciano F.-233",
       "nome": "Terracciano F.",
       "squadra": "Milan",
       "ruolo": "D",
       "quot": 2
     },
     {
-      "id": "Tchato-233",
+      "id": "Tchato-234",
       "nome": "Tchato",
       "squadra": "Frosinone",
-      "ruolo": "D",
-      "quot": 2
-    },
-    {
-      "id": "Kambwala-234",
-      "nome": "Kambwala",
-      "squadra": "Como",
       "ruolo": "D",
       "quot": 2
     },
@@ -1709,79 +1709,79 @@
       "quot": 1
     },
     {
-      "id": "Ziolkowski-246",
-      "nome": "Ziolkowski",
-      "squadra": "Monza",
-      "ruolo": "D",
-      "quot": 1
-    },
-    {
-      "id": "Walukiewicz-247",
+      "id": "Walukiewicz-246",
       "nome": "Walukiewicz",
       "squadra": "Sassuolo",
       "ruolo": "D",
       "quot": 1
     },
     {
-      "id": "Candè-248",
+      "id": "Candè-247",
       "nome": "Candè",
       "squadra": "Sassuolo",
       "ruolo": "D",
       "quot": 1
     },
     {
-      "id": "Pieragnolo-249",
+      "id": "Pieragnolo-248",
       "nome": "Pieragnolo",
       "squadra": "Sassuolo",
       "ruolo": "D",
       "quot": 1
     },
     {
-      "id": "Biraghi-250",
+      "id": "Biraghi-249",
       "nome": "Biraghi",
       "squadra": "Torino",
       "ruolo": "D",
       "quot": 1
     },
     {
-      "id": "Sverko-251",
+      "id": "Sverko-250",
       "nome": "Sverko",
       "squadra": "Venezia",
       "ruolo": "D",
       "quot": 1
     },
     {
-      "id": "Gomes-252",
+      "id": "Gomes-251",
       "nome": "Gomes",
       "squadra": "Venezia",
       "ruolo": "D",
       "quot": 1
     },
     {
-      "id": "Franjic-253",
+      "id": "Franjic-252",
       "nome": "Franjic",
       "squadra": "Venezia",
       "ruolo": "D",
       "quot": 1
     },
     {
-      "id": "Aurelio-254",
+      "id": "Aurelio-253",
       "nome": "Aurelio",
       "squadra": "Cagliari",
       "ruolo": "D",
       "quot": 1
     },
     {
-      "id": "Omar Fayed-255",
+      "id": "Omar Fayed-254",
       "nome": "Omar Fayed",
       "squadra": "Frosinone",
       "ruolo": "D",
       "quot": 1
     },
     {
-      "id": "Maye-256",
+      "id": "Maye-255",
       "nome": "Maye",
       "squadra": "Monza",
+      "ruolo": "D",
+      "quot": 1
+    },
+    {
+      "id": "Kambwala-256",
+      "nome": "Kambwala",
+      "squadra": "Como",
       "ruolo": "D",
       "quot": 1
     },
@@ -1800,23 +1800,23 @@
       "quot": 1
     },
     {
-      "id": "Paz N.-259",
-      "nome": "Paz N.",
-      "squadra": "Como",
-      "ruolo": "C",
-      "quot": 29
-    },
-    {
-      "id": "Rabiot-260",
+      "id": "Rabiot-259",
       "nome": "Rabiot",
       "squadra": "Milan",
       "ruolo": "C",
+      "quot": 30
+    },
+    {
+      "id": "Pulisic-260",
+      "nome": "Pulisic",
+      "squadra": "Milan",
+      "ruolo": "C",
       "quot": 29
     },
     {
-      "id": "Pulisic-261",
-      "nome": "Pulisic",
-      "squadra": "Milan",
+      "id": "Paz N.-261",
+      "nome": "Paz N.",
+      "squadra": "Como",
       "ruolo": "C",
       "quot": 28
     },
@@ -1825,21 +1825,21 @@
       "nome": "Calhanoglu",
       "squadra": "Inter",
       "ruolo": "C",
-      "quot": 27
+      "quot": 26
     },
     {
       "id": "Mora-263",
       "nome": "Mora",
       "squadra": "Roma",
       "ruolo": "C",
-      "quot": 24
+      "quot": 26
     },
     {
       "id": "De Bruyne-264",
       "nome": "De Bruyne",
       "squadra": "Napoli",
       "ruolo": "C",
-      "quot": 23
+      "quot": 24
     },
     {
       "id": "Baturina-265",
@@ -1849,380 +1849,380 @@
       "quot": 22
     },
     {
-      "id": "Zaccagni-266",
-      "nome": "Zaccagni",
-      "squadra": "Lazio",
-      "ruolo": "C",
-      "quot": 22
-    },
-    {
-      "id": "Calò-267",
+      "id": "Calò-266",
       "nome": "Calò",
       "squadra": "Frosinone",
       "ruolo": "C",
       "quot": 21
     },
     {
-      "id": "Orsolini-268",
+      "id": "Zaccagni-267",
+      "nome": "Zaccagni",
+      "squadra": "Lazio",
+      "ruolo": "C",
+      "quot": 21
+    },
+    {
+      "id": "McTominay-268",
+      "nome": "McTominay",
+      "squadra": "Napoli",
+      "ruolo": "C",
+      "quot": 21
+    },
+    {
+      "id": "Moreira-269",
+      "nome": "Moreira",
+      "squadra": "Milan",
+      "ruolo": "C",
+      "quot": 21
+    },
+    {
+      "id": "Orsolini-270",
       "nome": "Orsolini",
       "squadra": "Bologna",
       "ruolo": "C",
       "quot": 20
     },
     {
-      "id": "McTominay-269",
-      "nome": "McTominay",
-      "squadra": "Napoli",
+      "id": "Isaksen-271",
+      "nome": "Isaksen",
+      "squadra": "Lazio",
       "ruolo": "C",
       "quot": 20
     },
     {
-      "id": "Isaksen-270",
-      "nome": "Isaksen",
+      "id": "Taylor K.-272",
+      "nome": "Taylor K.",
       "squadra": "Lazio",
       "ruolo": "C",
       "quot": 19
     },
     {
-      "id": "Mastantuono-271",
+      "id": "Mastantuono-273",
       "nome": "Mastantuono",
       "squadra": "Fiorentina",
       "ruolo": "C",
       "quot": 19
     },
     {
-      "id": "Moreira-272",
-      "nome": "Moreira",
-      "squadra": "Milan",
+      "id": "Schmid-274",
+      "nome": "Schmid",
+      "squadra": "Frosinone",
       "ruolo": "C",
       "quot": 19
     },
     {
-      "id": "Barella-273",
+      "id": "Bernardeschi-275",
+      "nome": "Bernardeschi",
+      "squadra": "Bologna",
+      "ruolo": "C",
+      "quot": 18
+    },
+    {
+      "id": "Barella-276",
       "nome": "Barella",
       "squadra": "Inter",
       "ruolo": "C",
       "quot": 18
     },
     {
-      "id": "Zielinski-274",
-      "nome": "Zielinski",
-      "squadra": "Inter",
-      "ruolo": "C",
-      "quot": 18
-    },
-    {
-      "id": "Taylor K.-275",
-      "nome": "Taylor K.",
+      "id": "Frattesi-277",
+      "nome": "Frattesi",
       "squadra": "Lazio",
       "ruolo": "C",
       "quot": 18
     },
     {
-      "id": "Schmid-276",
-      "nome": "Schmid",
-      "squadra": "Frosinone",
+      "id": "Ekkelenkamp-278",
+      "nome": "Ekkelenkamp",
+      "squadra": "Udinese",
       "ruolo": "C",
       "quot": 18
     },
     {
-      "id": "Bernardeschi-277",
-      "nome": "Bernardeschi",
-      "squadra": "Bologna",
+      "id": "Da Cunha-279",
+      "nome": "Da Cunha",
+      "squadra": "Como",
       "ruolo": "C",
       "quot": 17
     },
     {
-      "id": "Politano-278",
+      "id": "Zielinski-280",
+      "nome": "Zielinski",
+      "squadra": "Inter",
+      "ruolo": "C",
+      "quot": 17
+    },
+    {
+      "id": "Politano-281",
       "nome": "Politano",
       "squadra": "Napoli",
       "ruolo": "C",
       "quot": 17
     },
     {
-      "id": "Ekkelenkamp-279",
-      "nome": "Ekkelenkamp",
-      "squadra": "Udinese",
-      "ruolo": "C",
-      "quot": 17
-    },
-    {
-      "id": "Frattesi-280",
-      "nome": "Frattesi",
-      "squadra": "Lazio",
+      "id": "Messias-282",
+      "nome": "Messias",
+      "squadra": "Genoa",
       "ruolo": "C",
       "quot": 16
     },
     {
-      "id": "Pobega-281",
+      "id": "Zalewski-283",
+      "nome": "Zalewski",
+      "squadra": "Atalanta",
+      "ruolo": "C",
+      "quot": 15
+    },
+    {
+      "id": "Pobega-284",
       "nome": "Pobega",
       "squadra": "Bologna",
       "ruolo": "C",
       "quot": 15
     },
     {
-      "id": "Da Cunha-282",
-      "nome": "Da Cunha",
-      "squadra": "Como",
+      "id": "Zhegrova-285",
+      "nome": "Zhegrova",
+      "squadra": "Juventus",
       "ruolo": "C",
       "quot": 15
     },
     {
-      "id": "Messias-283",
-      "nome": "Messias",
-      "squadra": "Genoa",
-      "ruolo": "C",
-      "quot": 15
-    },
-    {
-      "id": "Diouf-284",
-      "nome": "Diouf",
-      "squadra": "Inter",
-      "ruolo": "C",
-      "quot": 15
-    },
-    {
-      "id": "Cambiaghi-285",
+      "id": "Cambiaghi-286",
       "nome": "Cambiaghi",
       "squadra": "Bologna",
       "ruolo": "C",
       "quot": 14
     },
     {
-      "id": "Zhegrova-286",
-      "nome": "Zhegrova",
+      "id": "Diouf-287",
+      "nome": "Diouf",
+      "squadra": "Inter",
+      "ruolo": "C",
+      "quot": 14
+    },
+    {
+      "id": "Sucic P.-288",
+      "nome": "Sucic P.",
+      "squadra": "Inter",
+      "ruolo": "C",
+      "quot": 14
+    },
+    {
+      "id": "Koopmeiners-289",
+      "nome": "Koopmeiners",
       "squadra": "Juventus",
       "ruolo": "C",
       "quot": 14
     },
     {
-      "id": "Alajbegovic-287",
-      "nome": "Alajbegovic",
-      "squadra": "Juventus",
+      "id": "Modric-290",
+      "nome": "Modric",
+      "squadra": "Milan",
       "ruolo": "C",
       "quot": 14
     },
     {
-      "id": "Conceicao-288",
-      "nome": "Conceicao",
-      "squadra": "Juventus",
+      "id": "Cristante-291",
+      "nome": "Cristante",
+      "squadra": "Roma",
       "ruolo": "C",
       "quot": 14
     },
     {
-      "id": "Konè M.-289",
+      "id": "Konè M.-292",
       "nome": "Konè M.",
       "squadra": "Roma",
       "ruolo": "C",
       "quot": 14
     },
     {
-      "id": "Pisilli-290",
+      "id": "Pisilli-293",
       "nome": "Pisilli",
       "squadra": "Roma",
       "ruolo": "C",
       "quot": 14
     },
     {
-      "id": "Zalewski-291",
-      "nome": "Zalewski",
-      "squadra": "Atalanta",
+      "id": "Njie-294",
+      "nome": "Njie",
+      "squadra": "Fiorentina",
       "ruolo": "C",
-      "quot": 13
+      "quot": 14
     },
     {
-      "id": "Mandragora-292",
+      "id": "Mandragora-295",
       "nome": "Mandragora",
       "squadra": "Torino",
       "ruolo": "C",
       "quot": 13
     },
     {
-      "id": "Modric-293",
-      "nome": "Modric",
+      "id": "Baldanzi-296",
+      "nome": "Baldanzi",
+      "squadra": "Genoa",
+      "ruolo": "C",
+      "quot": 13
+    },
+    {
+      "id": "Alajbegovic-297",
+      "nome": "Alajbegovic",
+      "squadra": "Juventus",
+      "ruolo": "C",
+      "quot": 13
+    },
+    {
+      "id": "Conceicao-298",
+      "nome": "Conceicao",
+      "squadra": "Juventus",
+      "ruolo": "C",
+      "quot": 13
+    },
+    {
+      "id": "Coulibaly L.-299",
+      "nome": "Coulibaly L.",
+      "squadra": "Lecce",
+      "ruolo": "C",
+      "quot": 13
+    },
+    {
+      "id": "Matic-300",
+      "nome": "Matic",
+      "squadra": "Sassuolo",
+      "ruolo": "C",
+      "quot": 13
+    },
+    {
+      "id": "Zaniolo-301",
+      "nome": "Zaniolo",
+      "squadra": "Udinese",
+      "ruolo": "C",
+      "quot": 13
+    },
+    {
+      "id": "Cissè A.-302",
+      "nome": "Cissè A.",
       "squadra": "Milan",
       "ruolo": "C",
       "quot": 13
     },
     {
-      "id": "Cristante-294",
-      "nome": "Cristante",
-      "squadra": "Roma",
-      "ruolo": "C",
-      "quot": 13
-    },
-    {
-      "id": "Njie-295",
-      "nome": "Njie",
-      "squadra": "Fiorentina",
-      "ruolo": "C",
-      "quot": 13
-    },
-    {
-      "id": "Samardzic-296",
-      "nome": "Samardzic",
-      "squadra": "Atalanta",
+      "id": "Adopo-303",
+      "nome": "Adopo",
+      "squadra": "Cagliari",
       "ruolo": "C",
       "quot": 12
     },
     {
-      "id": "Romano-297",
+      "id": "Romano-304",
       "nome": "Romano",
       "squadra": "Cagliari",
       "ruolo": "C",
       "quot": 12
     },
     {
-      "id": "Caqueret-298",
+      "id": "Caqueret-305",
       "nome": "Caqueret",
       "squadra": "Como",
       "ruolo": "C",
       "quot": 12
     },
     {
-      "id": "Baldanzi-299",
-      "nome": "Baldanzi",
+      "id": "Ellertsson-306",
+      "nome": "Ellertsson",
       "squadra": "Genoa",
       "ruolo": "C",
       "quot": 12
     },
     {
-      "id": "Sucic P.-300",
-      "nome": "Sucic P.",
-      "squadra": "Inter",
+      "id": "Masini-307",
+      "nome": "Masini",
+      "squadra": "Frosinone",
       "ruolo": "C",
       "quot": 12
     },
     {
-      "id": "McKennie-301",
+      "id": "McKennie-308",
       "nome": "McKennie",
       "squadra": "Juventus",
       "ruolo": "C",
       "quot": 12
     },
     {
-      "id": "Koopmeiners-302",
-      "nome": "Koopmeiners",
-      "squadra": "Juventus",
+      "id": "Gilmour-309",
+      "nome": "Gilmour",
+      "squadra": "Napoli",
       "ruolo": "C",
       "quot": 12
     },
     {
-      "id": "Dele-Bashiru-303",
-      "nome": "Dele-Bashiru",
-      "squadra": "Lazio",
-      "ruolo": "C",
-      "quot": 12
-    },
-    {
-      "id": "Coulibaly L.-304",
-      "nome": "Coulibaly L.",
-      "squadra": "Lecce",
-      "ruolo": "C",
-      "quot": 12
-    },
-    {
-      "id": "Lobotka-305",
+      "id": "Lobotka-310",
       "nome": "Lobotka",
       "squadra": "Napoli",
       "ruolo": "C",
       "quot": 12
     },
     {
-      "id": "Matic-306",
-      "nome": "Matic",
-      "squadra": "Sassuolo",
-      "ruolo": "C",
-      "quot": 12
-    },
-    {
-      "id": "Adzic-307",
+      "id": "Adzic-311",
       "nome": "Adzic",
       "squadra": "Sassuolo",
       "ruolo": "C",
       "quot": 12
     },
     {
-      "id": "Gonzalez N.-308",
-      "nome": "Gonzalez N.",
-      "squadra": "Juventus",
+      "id": "Kessiè-312",
+      "nome": "Kessiè",
+      "squadra": "Atalanta",
       "ruolo": "C",
       "quot": 12
     },
     {
-      "id": "Mbangula-309",
+      "id": "Mbangula-313",
       "nome": "Mbangula",
       "squadra": "Bologna",
       "ruolo": "C",
       "quot": 12
     },
     {
-      "id": "Adopo-310",
-      "nome": "Adopo",
-      "squadra": "Cagliari",
+      "id": "Samardzic-314",
+      "nome": "Samardzic",
+      "squadra": "Atalanta",
       "ruolo": "C",
       "quot": 11
     },
     {
-      "id": "Ellertsson-311",
-      "nome": "Ellertsson",
-      "squadra": "Genoa",
-      "ruolo": "C",
-      "quot": 11
-    },
-    {
-      "id": "Belahyane-312",
+      "id": "Belahyane-315",
       "nome": "Belahyane",
       "squadra": "Lazio",
       "ruolo": "C",
       "quot": 11
     },
     {
-      "id": "Cancellieri-313",
+      "id": "Dele-Bashiru-316",
+      "nome": "Dele-Bashiru",
+      "squadra": "Lazio",
+      "ruolo": "C",
+      "quot": 11
+    },
+    {
+      "id": "Cancellieri-317",
       "nome": "Cancellieri",
       "squadra": "Lazio",
       "ruolo": "C",
       "quot": 11
     },
     {
-      "id": "Gilmour-314",
-      "nome": "Gilmour",
-      "squadra": "Napoli",
-      "ruolo": "C",
-      "quot": 11
-    },
-    {
-      "id": "Vergara-315",
+      "id": "Vergara-318",
       "nome": "Vergara",
       "squadra": "Napoli",
       "ruolo": "C",
       "quot": 11
     },
     {
-      "id": "Bakola-316",
-      "nome": "Bakola",
-      "squadra": "Sassuolo",
-      "ruolo": "C",
-      "quot": 11
-    },
-    {
-      "id": "Vlasic-317",
-      "nome": "Vlasic",
-      "squadra": "Torino",
-      "ruolo": "C",
-      "quot": 11
-    },
-    {
-      "id": "Zaniolo-318",
-      "nome": "Zaniolo",
-      "squadra": "Udinese",
-      "ruolo": "C",
-      "quot": 11
-    },
-    {
-      "id": "Cissè A.-319",
-      "nome": "Cissè A.",
-      "squadra": "Milan",
+      "id": "Gonzalez N.-319",
+      "nome": "Gonzalez N.",
+      "squadra": "Juventus",
       "ruolo": "C",
       "quot": 11
     },
@@ -2255,37 +2255,37 @@
       "quot": 10
     },
     {
-      "id": "Perrone-324",
-      "nome": "Perrone",
+      "id": "Liberali-324",
+      "nome": "Liberali",
       "squadra": "Como",
       "ruolo": "C",
       "quot": 10
     },
     {
-      "id": "Gudmundsson A.-325",
+      "id": "Fabbian-325",
+      "nome": "Fabbian",
+      "squadra": "Parma",
+      "ruolo": "C",
+      "quot": 10
+    },
+    {
+      "id": "Gudmundsson A.-326",
       "nome": "Gudmundsson A.",
       "squadra": "Lazio",
       "ruolo": "C",
       "quot": 10
     },
     {
-      "id": "Masini-326",
-      "nome": "Masini",
-      "squadra": "Frosinone",
-      "ruolo": "C",
-      "quot": 10
-    },
-    {
-      "id": "Saelemaekers-327",
-      "nome": "Saelemaekers",
-      "squadra": "Milan",
-      "ruolo": "C",
-      "quot": 10
-    },
-    {
-      "id": "Chukwueze-328",
+      "id": "Chukwueze-327",
       "nome": "Chukwueze",
       "squadra": "Milan",
+      "ruolo": "C",
+      "quot": 10
+    },
+    {
+      "id": "Bakola-328",
+      "nome": "Bakola",
+      "squadra": "Sassuolo",
       "ruolo": "C",
       "quot": 10
     },
@@ -2304,44 +2304,44 @@
       "quot": 10
     },
     {
-      "id": "Kessiè-331",
-      "nome": "Kessiè",
+      "id": "Vlasic-331",
+      "nome": "Vlasic",
+      "squadra": "Torino",
+      "ruolo": "C",
+      "quot": 10
+    },
+    {
+      "id": "Elmas-332",
+      "nome": "Elmas",
       "squadra": "Atalanta",
       "ruolo": "C",
       "quot": 10
     },
     {
-      "id": "Hutchinson-332",
+      "id": "Hutchinson-333",
       "nome": "Hutchinson",
       "squadra": "Milan",
       "ruolo": "C",
       "quot": 10
     },
     {
-      "id": "Goncalves P.-333",
+      "id": "Braganca-334",
+      "nome": "Braganca",
+      "squadra": "Torino",
+      "ruolo": "C",
+      "quot": 10
+    },
+    {
+      "id": "Goncalves P.-335",
       "nome": "Goncalves P.",
       "squadra": "Fiorentina",
       "ruolo": "C",
       "quot": 10
     },
     {
-      "id": "Liberali-334",
-      "nome": "Liberali",
+      "id": "Perrone-336",
+      "nome": "Perrone",
       "squadra": "Como",
-      "ruolo": "C",
-      "quot": 9
-    },
-    {
-      "id": "Atta-335",
-      "nome": "Atta",
-      "squadra": "Fiorentina",
-      "ruolo": "C",
-      "quot": 9
-    },
-    {
-      "id": "Fabbian-336",
-      "nome": "Fabbian",
-      "squadra": "Parma",
       "ruolo": "C",
       "quot": 9
     },
@@ -2353,9 +2353,9 @@
       "quot": 9
     },
     {
-      "id": "Douglas Luiz-338",
-      "nome": "Douglas Luiz",
-      "squadra": "Juventus",
+      "id": "Saelemaekers-338",
+      "nome": "Saelemaekers",
+      "squadra": "Milan",
       "ruolo": "C",
       "quot": 9
     },
@@ -2367,51 +2367,51 @@
       "quot": 9
     },
     {
-      "id": "Colpani-340",
-      "nome": "Colpani",
-      "squadra": "Monza",
-      "ruolo": "C",
-      "quot": 9
-    },
-    {
-      "id": "Zambo Anguissa-341",
-      "nome": "Zambo Anguissa",
-      "squadra": "Napoli",
-      "ruolo": "C",
-      "quot": 9
-    },
-    {
-      "id": "Perez K.-342",
+      "id": "Perez K.-340",
       "nome": "Perez K.",
       "squadra": "Venezia",
       "ruolo": "C",
       "quot": 9
     },
     {
-      "id": "Braganca-343",
-      "nome": "Braganca",
-      "squadra": "Torino",
-      "ruolo": "C",
-      "quot": 9
-    },
-    {
-      "id": "Milla-344",
+      "id": "Milla-341",
       "nome": "Milla",
       "squadra": "Como",
       "ruolo": "C",
       "quot": 8
     },
     {
-      "id": "Fagioli-345",
+      "id": "Fagioli-342",
       "nome": "Fagioli",
       "squadra": "Fiorentina",
       "ruolo": "C",
       "quot": 8
     },
     {
-      "id": "Frendrup-346",
+      "id": "Atta-343",
+      "nome": "Atta",
+      "squadra": "Fiorentina",
+      "ruolo": "C",
+      "quot": 8
+    },
+    {
+      "id": "Frendrup-344",
       "nome": "Frendrup",
       "squadra": "Genoa",
+      "ruolo": "C",
+      "quot": 8
+    },
+    {
+      "id": "Douglas Luiz-345",
+      "nome": "Douglas Luiz",
+      "squadra": "Juventus",
+      "ruolo": "C",
+      "quot": 8
+    },
+    {
+      "id": "Jashari-346",
+      "nome": "Jashari",
+      "squadra": "Milan",
       "ruolo": "C",
       "quot": 8
     },
@@ -2423,58 +2423,58 @@
       "quot": 8
     },
     {
-      "id": "Thorstvedt-348",
-      "nome": "Thorstvedt",
-      "squadra": "Sassuolo",
+      "id": "Colpani-348",
+      "nome": "Colpani",
+      "squadra": "Monza",
       "ruolo": "C",
       "quot": 8
     },
     {
-      "id": "Volpato-349",
+      "id": "Zambo Anguissa-349",
+      "nome": "Zambo Anguissa",
+      "squadra": "Napoli",
+      "ruolo": "C",
+      "quot": 8
+    },
+    {
+      "id": "Volpato-350",
       "nome": "Volpato",
       "squadra": "Sassuolo",
       "ruolo": "C",
       "quot": 8
     },
     {
-      "id": "Karlstrom-350",
+      "id": "Karlstrom-351",
       "nome": "Karlstrom",
       "squadra": "Udinese",
       "ruolo": "C",
       "quot": 8
     },
     {
-      "id": "Piotrowski-351",
+      "id": "Piotrowski-352",
       "nome": "Piotrowski",
       "squadra": "Udinese",
       "ruolo": "C",
       "quot": 8
     },
     {
-      "id": "Basic-352",
+      "id": "Basic-353",
       "nome": "Basic",
       "squadra": "Venezia",
       "ruolo": "C",
       "quot": 8
     },
     {
-      "id": "Jones C.-353",
-      "nome": "Jones C.",
-      "squadra": "Inter",
-      "ruolo": "C",
-      "quot": 8
-    },
-    {
-      "id": "Elmas-354",
-      "nome": "Elmas",
-      "squadra": "Atalanta",
-      "ruolo": "C",
-      "quot": 8
-    },
-    {
-      "id": "De Roon-355",
+      "id": "De Roon-354",
       "nome": "De Roon",
       "squadra": "Roma",
+      "ruolo": "C",
+      "quot": 7
+    },
+    {
+      "id": "Rowe-355",
+      "nome": "Rowe",
+      "squadra": "Atalanta",
       "ruolo": "C",
       "quot": 7
     },
@@ -2486,30 +2486,30 @@
       "quot": 7
     },
     {
-      "id": "Rodriguez Je.-357",
-      "nome": "Rodriguez Je.",
-      "squadra": "Como",
-      "ruolo": "C",
-      "quot": 7
-    },
-    {
-      "id": "Ndour-358",
-      "nome": "Ndour",
-      "squadra": "Fiorentina",
-      "ruolo": "C",
-      "quot": 7
-    },
-    {
-      "id": "Mkhitaryan-359",
+      "id": "Mkhitaryan-357",
       "nome": "Mkhitaryan",
       "squadra": "Inter",
       "ruolo": "C",
       "quot": 7
     },
     {
-      "id": "Maleh-360",
+      "id": "Maleh-358",
       "nome": "Maleh",
       "squadra": "Lecce",
+      "ruolo": "C",
+      "quot": 7
+    },
+    {
+      "id": "Thorstvedt-359",
+      "nome": "Thorstvedt",
+      "squadra": "Sassuolo",
+      "ruolo": "C",
+      "quot": 7
+    },
+    {
+      "id": "Jones C.-360",
+      "nome": "Jones C.",
+      "squadra": "Inter",
       "ruolo": "C",
       "quot": 7
     },
@@ -2521,11 +2521,11 @@
       "quot": 7
     },
     {
-      "id": "Rowe-362",
-      "nome": "Rowe",
-      "squadra": "Atalanta",
+      "id": "Sierro-362",
+      "nome": "Sierro",
+      "squadra": "Parma",
       "ruolo": "C",
-      "quot": 6
+      "quot": 7
     },
     {
       "id": "Odgaard-363",
@@ -2542,23 +2542,23 @@
       "quot": 6
     },
     {
-      "id": "Fini-365",
-      "nome": "Fini",
-      "squadra": "Frosinone",
+      "id": "Rodriguez Je.-365",
+      "nome": "Rodriguez Je.",
+      "squadra": "Como",
       "ruolo": "C",
       "quot": 6
     },
     {
-      "id": "Locatelli-366",
+      "id": "Ndour-366",
+      "nome": "Ndour",
+      "squadra": "Fiorentina",
+      "ruolo": "C",
+      "quot": 6
+    },
+    {
+      "id": "Locatelli-367",
       "nome": "Locatelli",
       "squadra": "Juventus",
-      "ruolo": "C",
-      "quot": 6
-    },
-    {
-      "id": "Jashari-367",
-      "nome": "Jashari",
-      "squadra": "Milan",
       "ruolo": "C",
       "quot": 6
     },
@@ -2577,247 +2577,247 @@
       "quot": 6
     },
     {
-      "id": "Gineitis-370",
-      "nome": "Gineitis",
-      "squadra": "Torino",
-      "ruolo": "C",
-      "quot": 6
-    },
-    {
-      "id": "Busio-371",
+      "id": "Busio-370",
       "nome": "Busio",
       "squadra": "Venezia",
       "ruolo": "C",
       "quot": 6
     },
     {
-      "id": "Sierro-372",
-      "nome": "Sierro",
-      "squadra": "Parma",
-      "ruolo": "C",
-      "quot": 6
-    },
-    {
-      "id": "Pasalic-373",
+      "id": "Pasalic-371",
       "nome": "Pasalic",
       "squadra": "Atalanta",
       "ruolo": "C",
       "quot": 5
     },
     {
-      "id": "Dominguez B.-374",
+      "id": "Dominguez B.-372",
       "nome": "Dominguez B.",
       "squadra": "Sassuolo",
       "ruolo": "C",
       "quot": 5
     },
     {
-      "id": "Deiola-375",
+      "id": "Deiola-373",
       "nome": "Deiola",
       "squadra": "Cagliari",
       "ruolo": "C",
       "quot": 5
     },
     {
-      "id": "Oulai-376",
-      "nome": "Oulai",
-      "squadra": "Fiorentina",
+      "id": "Fazzini-374",
+      "nome": "Fazzini",
+      "squadra": "Cagliari",
       "ruolo": "C",
       "quot": 5
     },
     {
-      "id": "Brescianini-377",
+      "id": "Brescianini-375",
       "nome": "Brescianini",
       "squadra": "Fiorentina",
       "ruolo": "C",
       "quot": 5
     },
     {
-      "id": "Zerbin-378",
+      "id": "Fini-376",
+      "nome": "Fini",
+      "squadra": "Frosinone",
+      "ruolo": "C",
+      "quot": 5
+    },
+    {
+      "id": "Zerbin-377",
       "nome": "Zerbin",
       "squadra": "Frosinone",
       "ruolo": "C",
       "quot": 5
     },
     {
-      "id": "Amorim-379",
-      "nome": "Amorim",
+      "id": "Traorè Hj.-378",
+      "nome": "Traorè Hj.",
       "squadra": "Genoa",
       "ruolo": "C",
       "quot": 5
     },
     {
-      "id": "Rovella-380",
-      "nome": "Rovella",
-      "squadra": "Lazio",
-      "ruolo": "C",
-      "quot": 5
-    },
-    {
-      "id": "Gorter-381",
+      "id": "Gorter-379",
       "nome": "Gorter",
       "squadra": "Lecce",
       "ruolo": "C",
       "quot": 5
     },
     {
-      "id": "Casadei-382",
-      "nome": "Casadei",
+      "id": "Pessina-380",
+      "nome": "Pessina",
+      "squadra": "Monza",
+      "ruolo": "C",
+      "quot": 5
+    },
+    {
+      "id": "Gineitis-381",
+      "nome": "Gineitis",
       "squadra": "Torino",
       "ruolo": "C",
       "quot": 5
     },
     {
-      "id": "Unai Gomez-383",
-      "nome": "Unai Gomez",
-      "squadra": "Udinese",
-      "ruolo": "C",
-      "quot": 5
-    },
-    {
-      "id": "Sohm-384",
+      "id": "Sohm-382",
       "nome": "Sohm",
       "squadra": "Venezia",
       "ruolo": "C",
       "quot": 5
     },
     {
-      "id": "Pellegrini Lo.-385",
+      "id": "Pellegrini Lo.-383",
       "nome": "Pellegrini Lo.",
       "squadra": "Roma",
       "ruolo": "C",
       "quot": 5
     },
     {
-      "id": "Sarr P.-386",
+      "id": "Foe Ondoa-384",
+      "nome": "Foe Ondoa",
+      "squadra": "Monza",
+      "ruolo": "C",
+      "quot": 5
+    },
+    {
+      "id": "Sarr P.-385",
       "nome": "Sarr P.",
       "squadra": "Juventus",
       "ruolo": "C",
       "quot": 5
     },
     {
-      "id": "Fazzini-387",
-      "nome": "Fazzini",
-      "squadra": "Cagliari",
-      "ruolo": "C",
-      "quot": 4
-    },
-    {
-      "id": "Addai-388",
+      "id": "Addai-386",
       "nome": "Addai",
       "squadra": "Como",
       "ruolo": "C",
       "quot": 4
     },
     {
-      "id": "Hasa-389",
+      "id": "Oulai-387",
+      "nome": "Oulai",
+      "squadra": "Fiorentina",
+      "ruolo": "C",
+      "quot": 4
+    },
+    {
+      "id": "Hasa-388",
       "nome": "Hasa",
       "squadra": "Frosinone",
       "ruolo": "C",
       "quot": 4
     },
     {
-      "id": "Traorè Hj.-390",
-      "nome": "Traorè Hj.",
+      "id": "Amorim-389",
+      "nome": "Amorim",
       "squadra": "Genoa",
       "ruolo": "C",
       "quot": 4
     },
     {
-      "id": "Luis Henrique-391",
-      "nome": "Luis Henrique",
-      "squadra": "Inter",
-      "ruolo": "C",
-      "quot": 4
-    },
-    {
-      "id": "Thuram K.-392",
+      "id": "Thuram K.-390",
       "nome": "Thuram K.",
       "squadra": "Juventus",
       "ruolo": "C",
       "quot": 4
     },
     {
-      "id": "Ngom-393",
+      "id": "Rovella-391",
+      "nome": "Rovella",
+      "squadra": "Lazio",
+      "ruolo": "C",
+      "quot": 4
+    },
+    {
+      "id": "Ngom-392",
       "nome": "Ngom",
       "squadra": "Lecce",
       "ruolo": "C",
       "quot": 4
     },
     {
-      "id": "Pierotti-394",
+      "id": "Pierotti-393",
       "nome": "Pierotti",
       "squadra": "Lecce",
       "ruolo": "C",
       "quot": 4
     },
     {
-      "id": "Loftus-Cheek-395",
+      "id": "Loftus-Cheek-394",
       "nome": "Loftus-Cheek",
       "squadra": "Milan",
       "ruolo": "C",
       "quot": 4
     },
     {
-      "id": "Bernabè-396",
-      "nome": "Bernabè",
-      "squadra": "Parma",
-      "ruolo": "C",
-      "quot": 4
-    },
-    {
-      "id": "Konè I.-397",
-      "nome": "Konè I.",
-      "squadra": "Sassuolo",
-      "ruolo": "C",
-      "quot": 4
-    },
-    {
-      "id": "Ilic-398",
+      "id": "Ilic-395",
       "nome": "Ilic",
       "squadra": "Lecce",
       "ruolo": "C",
       "quot": 4
     },
     {
-      "id": "Helgason-399",
+      "id": "Casadei-396",
+      "nome": "Casadei",
+      "squadra": "Torino",
+      "ruolo": "C",
+      "quot": 4
+    },
+    {
+      "id": "Unai Gomez-397",
+      "nome": "Unai Gomez",
+      "squadra": "Udinese",
+      "ruolo": "C",
+      "quot": 4
+    },
+    {
+      "id": "Helgason-398",
       "nome": "Helgason",
       "squadra": "Venezia",
       "ruolo": "C",
       "quot": 4
     },
     {
-      "id": "Sow-400",
+      "id": "Sow-399",
       "nome": "Sow",
       "squadra": "Genoa",
       "ruolo": "C",
       "quot": 4
     },
     {
-      "id": "Foe Ondoa-401",
-      "nome": "Foe Ondoa",
-      "squadra": "Monza",
-      "ruolo": "C",
-      "quot": 4
-    },
-    {
-      "id": "Wiafe-402",
+      "id": "Wiafe-400",
       "nome": "Wiafe",
       "squadra": "Genoa",
       "ruolo": "C",
       "quot": 4
     },
     {
-      "id": "Moro N.-403",
+      "id": "Moro N.-401",
       "nome": "Moro N.",
       "squadra": "Bologna",
       "ruolo": "C",
       "quot": 3
     },
     {
-      "id": "Meichtry-404",
+      "id": "Lahdo-402",
+      "nome": "Lahdo",
+      "squadra": "Como",
+      "ruolo": "C",
+      "quot": 3
+    },
+    {
+      "id": "Meichtry-403",
       "nome": "Meichtry",
       "squadra": "Genoa",
+      "ruolo": "C",
+      "quot": 3
+    },
+    {
+      "id": "Luis Henrique-404",
+      "nome": "Luis Henrique",
+      "squadra": "Inter",
       "ruolo": "C",
       "quot": 3
     },
@@ -2836,8 +2836,8 @@
       "quot": 3
     },
     {
-      "id": "Pessina-407",
-      "nome": "Pessina",
+      "id": "Colombo L.-407",
+      "nome": "Colombo L.",
       "squadra": "Monza",
       "ruolo": "C",
       "quot": 3
@@ -2857,37 +2857,37 @@
       "quot": 3
     },
     {
-      "id": "Lipani-410",
-      "nome": "Lipani",
+      "id": "Bernabè-410",
+      "nome": "Bernabè",
+      "squadra": "Parma",
+      "ruolo": "C",
+      "quot": 3
+    },
+    {
+      "id": "Konè I.-411",
+      "nome": "Konè I.",
       "squadra": "Sassuolo",
       "ruolo": "C",
       "quot": 3
     },
     {
-      "id": "Ilkhan-411",
+      "id": "Ilkhan-412",
       "nome": "Ilkhan",
       "squadra": "Torino",
       "ruolo": "C",
       "quot": 3
     },
     {
-      "id": "Oristanio-412",
+      "id": "Oristanio-413",
       "nome": "Oristanio",
       "squadra": "Torino",
       "ruolo": "C",
       "quot": 3
     },
     {
-      "id": "Miller L.-413",
+      "id": "Miller L.-414",
       "nome": "Miller L.",
       "squadra": "Udinese",
-      "ruolo": "C",
-      "quot": 3
-    },
-    {
-      "id": "Tourè I.-414",
-      "nome": "Tourè I.",
-      "squadra": "Monza",
       "ruolo": "C",
       "quot": 3
     },
@@ -2899,30 +2899,30 @@
       "quot": 3
     },
     {
-      "id": "Sulemana I.-416",
+      "id": "Lovric-416",
+      "nome": "Lovric",
+      "squadra": "Udinese",
+      "ruolo": "C",
+      "quot": 3
+    },
+    {
+      "id": "Sulemana I.-417",
       "nome": "Sulemana I.",
       "squadra": "Sassuolo",
       "ruolo": "C",
       "quot": 2
     },
     {
-      "id": "Amondarain-417",
+      "id": "Amondarain-418",
       "nome": "Amondarain",
       "squadra": "Bologna",
       "ruolo": "C",
       "quot": 2
     },
     {
-      "id": "El Azzouzi O.-418",
+      "id": "El Azzouzi O.-419",
       "nome": "El Azzouzi O.",
       "squadra": "Bologna",
-      "ruolo": "C",
-      "quot": 2
-    },
-    {
-      "id": "Liteta-419",
-      "nome": "Liteta",
-      "squadra": "Cagliari",
       "ruolo": "C",
       "quot": 2
     },
@@ -2934,128 +2934,128 @@
       "quot": 2
     },
     {
-      "id": "Stankovic A.-421",
-      "nome": "Stankovic A.",
-      "squadra": "Inter",
-      "ruolo": "C",
-      "quot": 2
-    },
-    {
-      "id": "Kaba-422",
+      "id": "Kaba-421",
       "nome": "Kaba",
       "squadra": "Lecce",
       "ruolo": "C",
       "quot": 2
     },
     {
-      "id": "Colombo L.-423",
-      "nome": "Colombo L.",
-      "squadra": "Monza",
-      "ruolo": "C",
-      "quot": 2
-    },
-    {
-      "id": "Cremaschi-424",
+      "id": "Cremaschi-422",
       "nome": "Cremaschi",
       "squadra": "Parma",
       "ruolo": "C",
       "quot": 2
     },
     {
-      "id": "Nicolussi Caviglia-425",
-      "nome": "Nicolussi Caviglia",
-      "squadra": "Parma",
-      "ruolo": "C",
-      "quot": 2
-    },
-    {
-      "id": "Diallo O.-426",
+      "id": "Diallo O.-423",
       "nome": "Diallo O.",
       "squadra": "Parma",
       "ruolo": "C",
       "quot": 2
     },
     {
-      "id": "Aboukhlal-427",
+      "id": "Lipani-424",
+      "nome": "Lipani",
+      "squadra": "Sassuolo",
+      "ruolo": "C",
+      "quot": 2
+    },
+    {
+      "id": "Aboukhlal-425",
       "nome": "Aboukhlal",
       "squadra": "Torino",
       "ruolo": "C",
       "quot": 2
     },
     {
-      "id": "Zarraga-428",
+      "id": "Zarraga-426",
       "nome": "Zarraga",
       "squadra": "Udinese",
       "ruolo": "C",
       "quot": 2
     },
     {
-      "id": "Chakvetadze-429",
+      "id": "Chakvetadze-427",
       "nome": "Chakvetadze",
       "squadra": "Udinese",
       "ruolo": "C",
       "quot": 2
     },
     {
-      "id": "Dagasso-430",
+      "id": "Dagasso-428",
       "nome": "Dagasso",
       "squadra": "Venezia",
       "ruolo": "C",
       "quot": 2
     },
     {
-      "id": "Mout-431",
+      "id": "Tourè I.-429",
+      "nome": "Tourè I.",
+      "squadra": "Monza",
+      "ruolo": "C",
+      "quot": 2
+    },
+    {
+      "id": "Mout-430",
       "nome": "Mout",
       "squadra": "Monza",
       "ruolo": "C",
       "quot": 2
     },
     {
-      "id": "Jovanovic-432",
+      "id": "Jovanovic-431",
       "nome": "Jovanovic",
       "squadra": "Udinese",
       "ruolo": "C",
       "quot": 2
     },
     {
-      "id": "Fernandez T.-433",
+      "id": "Fernandez T.-432",
       "nome": "Fernandez T.",
       "squadra": "Venezia",
       "ruolo": "C",
       "quot": 2
     },
     {
-      "id": "Lahdo-434",
-      "nome": "Lahdo",
-      "squadra": "Como",
+      "id": "Liteta-433",
+      "nome": "Liteta",
+      "squadra": "Cagliari",
       "ruolo": "C",
       "quot": 1
     },
     {
-      "id": "El Azzouzi A.-435",
+      "id": "El Azzouzi A.-434",
       "nome": "El Azzouzi A.",
       "squadra": "Frosinone",
       "ruolo": "C",
       "quot": 1
     },
     {
-      "id": "Kone B.-436",
+      "id": "Kone B.-435",
       "nome": "Kone B.",
       "squadra": "Frosinone",
       "ruolo": "C",
       "quot": 1
     },
     {
-      "id": "Gelli F.-437",
+      "id": "Gelli F.-436",
       "nome": "Gelli F.",
       "squadra": "Frosinone",
       "ruolo": "C",
       "quot": 1
     },
     {
-      "id": "Venturino-438",
+      "id": "Venturino-437",
       "nome": "Venturino",
       "squadra": "Genoa",
+      "ruolo": "C",
+      "quot": 1
+    },
+    {
+      "id": "Stankovic A.-438",
+      "nome": "Stankovic A.",
+      "squadra": "Inter",
       "ruolo": "C",
       "quot": 1
     },
@@ -3095,72 +3095,72 @@
       "quot": 1
     },
     {
-      "id": "Boloca-444",
+      "id": "Nicolussi Caviglia-444",
+      "nome": "Nicolussi Caviglia",
+      "squadra": "Parma",
+      "ruolo": "C",
+      "quot": 1
+    },
+    {
+      "id": "Boloca-445",
       "nome": "Boloca",
       "squadra": "Sassuolo",
       "ruolo": "C",
       "quot": 1
     },
     {
-      "id": "Duncan-445",
+      "id": "Duncan-446",
       "nome": "Duncan",
       "squadra": "Venezia",
       "ruolo": "C",
       "quot": 1
     },
     {
-      "id": "Grillitsch-446",
+      "id": "Grillitsch-447",
       "nome": "Grillitsch",
       "squadra": "Frosinone",
       "ruolo": "C",
       "quot": 1
     },
     {
-      "id": "Forson O.-447",
+      "id": "Forson O.-448",
       "nome": "Forson O.",
       "squadra": "Monza",
       "ruolo": "C",
       "quot": 1
     },
     {
-      "id": "Laerke-448",
+      "id": "Laerke-449",
       "nome": "Laerke",
       "squadra": "Lecce",
       "ruolo": "C",
       "quot": 1
     },
     {
-      "id": "Comotto-449",
+      "id": "Comotto-450",
       "nome": "Comotto",
       "squadra": "Milan",
       "ruolo": "C",
       "quot": 1
     },
     {
-      "id": "Ciervo-450",
+      "id": "Ciervo-451",
       "nome": "Ciervo",
       "squadra": "Cagliari",
       "ruolo": "C",
       "quot": 1
     },
     {
-      "id": "Gagliardini-451",
+      "id": "Gagliardini-452",
       "nome": "Gagliardini",
       "squadra": "Cagliari",
       "ruolo": "C",
       "quot": 1
     },
     {
-      "id": "Libra-452",
+      "id": "Libra-453",
       "nome": "Libra",
       "squadra": "Bologna",
-      "ruolo": "C",
-      "quot": 1
-    },
-    {
-      "id": "Lovric-453",
-      "nome": "Lovric",
-      "squadra": "Udinese",
       "ruolo": "C",
       "quot": 1
     },
@@ -3169,14 +3169,14 @@
       "nome": "Malen",
       "squadra": "Roma",
       "ruolo": "A",
-      "quot": 37
+      "quot": 40
     },
     {
       "id": "Thuram-455",
       "nome": "Thuram",
       "squadra": "Inter",
       "ruolo": "A",
-      "quot": 35
+      "quot": 36
     },
     {
       "id": "Martinez L.-456",
@@ -3186,149 +3186,149 @@
       "quot": 32
     },
     {
-      "id": "Douvikas-457",
+      "id": "Krstovic-457",
+      "nome": "Krstovic",
+      "squadra": "Atalanta",
+      "ruolo": "A",
+      "quot": 26
+    },
+    {
+      "id": "Douvikas-458",
       "nome": "Douvikas",
       "squadra": "Como",
       "ruolo": "A",
-      "quot": 27
+      "quot": 26
     },
     {
-      "id": "Krstovic-458",
-      "nome": "Krstovic",
-      "squadra": "Atalanta",
+      "id": "Esposito F.P.-459",
+      "nome": "Esposito F.P.",
+      "squadra": "Inter",
       "ruolo": "A",
       "quot": 25
     },
     {
-      "id": "Hojlund-459",
+      "id": "Varela G.-460",
+      "nome": "Varela G.",
+      "squadra": "Monza",
+      "ruolo": "A",
+      "quot": 23
+    },
+    {
+      "id": "Hojlund-461",
       "nome": "Hojlund",
       "squadra": "Napoli",
       "ruolo": "A",
-      "quot": 24
+      "quot": 23
     },
     {
-      "id": "Esposito F.P.-460",
-      "nome": "Esposito F.P.",
-      "squadra": "Inter",
-      "ruolo": "A",
-      "quot": 21
-    },
-    {
-      "id": "Soulè-461",
+      "id": "Soulè-462",
       "nome": "Soulè",
       "squadra": "Roma",
       "ruolo": "A",
+      "quot": 22
+    },
+    {
+      "id": "Noslin-463",
+      "nome": "Noslin",
+      "squadra": "Lazio",
+      "ruolo": "A",
       "quot": 21
     },
     {
-      "id": "Varela G.-462",
-      "nome": "Varela G.",
-      "squadra": "Monza",
+      "id": "Woltemade-464",
+      "nome": "Woltemade",
+      "squadra": "Juventus",
+      "ruolo": "A",
+      "quot": 21
+    },
+    {
+      "id": "Ramos G.-465",
+      "nome": "Ramos G.",
+      "squadra": "Milan",
       "ruolo": "A",
       "quot": 20
     },
     {
-      "id": "Esposito Se.-463",
+      "id": "Esposito Se.-466",
       "nome": "Esposito Se.",
       "squadra": "Sassuolo",
       "ruolo": "A",
       "quot": 19
     },
     {
-      "id": "Ramos G.-464",
-      "nome": "Ramos G.",
-      "squadra": "Milan",
+      "id": "Osmajic-467",
+      "nome": "Osmajic",
+      "squadra": "Genoa",
       "ruolo": "A",
       "quot": 19
     },
     {
-      "id": "Woltemade-465",
-      "nome": "Woltemade",
-      "squadra": "Juventus",
+      "id": "Maldini-468",
+      "nome": "Maldini",
+      "squadra": "Cagliari",
       "ruolo": "A",
-      "quot": 19
+      "quot": 18
     },
     {
-      "id": "Raimondo-466",
-      "nome": "Raimondo",
+      "id": "Kvernadze-469",
+      "nome": "Kvernadze",
       "squadra": "Frosinone",
       "ruolo": "A",
       "quot": 18
     },
     {
-      "id": "Noslin-467",
-      "nome": "Noslin",
-      "squadra": "Lazio",
+      "id": "Kolo Muani-470",
+      "nome": "Kolo Muani",
+      "squadra": "Juventus",
       "ruolo": "A",
       "quot": 18
     },
     {
-      "id": "Adams C.-468",
+      "id": "Adams C.-471",
       "nome": "Adams C.",
       "squadra": "Torino",
       "ruolo": "A",
       "quot": 18
     },
     {
-      "id": "Simeone-469",
+      "id": "Simeone-472",
       "nome": "Simeone",
       "squadra": "Torino",
       "ruolo": "A",
       "quot": 18
     },
     {
-      "id": "Maldini-470",
-      "nome": "Maldini",
-      "squadra": "Cagliari",
+      "id": "De Ketelaere-473",
+      "nome": "De Ketelaere",
+      "squadra": "Atalanta",
       "ruolo": "A",
       "quot": 17
     },
     {
-      "id": "Ghedjemis-471",
+      "id": "Ghedjemis-474",
       "nome": "Ghedjemis",
       "squadra": "Frosinone",
       "ruolo": "A",
       "quot": 17
     },
     {
-      "id": "Kvernadze-472",
-      "nome": "Kvernadze",
+      "id": "Raimondo-475",
+      "nome": "Raimondo",
       "squadra": "Frosinone",
       "ruolo": "A",
       "quot": 17
-    },
-    {
-      "id": "Kolo Muani-473",
-      "nome": "Kolo Muani",
-      "squadra": "Juventus",
-      "ruolo": "A",
-      "quot": 17
-    },
-    {
-      "id": "Kean-474",
-      "nome": "Kean",
-      "squadra": "Como",
-      "ruolo": "A",
-      "quot": 16
-    },
-    {
-      "id": "Pellegrino M.-475",
-      "nome": "Pellegrino M.",
-      "squadra": "Fiorentina",
-      "ruolo": "A",
-      "quot": 16
     },
     {
       "id": "Dybala-476",
       "nome": "Dybala",
       "squadra": "Roma",
       "ruolo": "A",
-      "quot": 16
+      "quot": 17
     },
     {
-      "id": "Berardi-477",
-      "nome": "Berardi",
-      "squadra": "Sassuolo",
+      "id": "Pellegrino M.-477",
+      "nome": "Pellegrino M.",
+      "squadra": "Fiorentina",
       "ruolo": "A",
       "quot": 16
     },
@@ -3340,46 +3340,46 @@
       "quot": 16
     },
     {
-      "id": "Romero D.-479",
-      "nome": "Romero D.",
-      "squadra": "Parma",
+      "id": "Pinamonti-479",
+      "nome": "Pinamonti",
+      "squadra": "Lazio",
       "ruolo": "A",
       "quot": 16
     },
     {
-      "id": "Osmajic-480",
-      "nome": "Osmajic",
-      "squadra": "Genoa",
+      "id": "Robinson J.-480",
+      "nome": "Robinson J.",
+      "squadra": "Monza",
       "ruolo": "A",
       "quot": 16
     },
     {
-      "id": "Castro S.-481",
+      "id": "Kean-481",
+      "nome": "Kean",
+      "squadra": "Como",
+      "ruolo": "A",
+      "quot": 15
+    },
+    {
+      "id": "Castro S.-482",
       "nome": "Castro S.",
       "squadra": "Roma",
       "ruolo": "A",
       "quot": 15
     },
     {
-      "id": "Pinamonti-482",
-      "nome": "Pinamonti",
-      "squadra": "Lazio",
+      "id": "Berardi-483",
+      "nome": "Berardi",
+      "squadra": "Sassuolo",
       "ruolo": "A",
       "quot": 15
     },
     {
-      "id": "De Ketelaere-483",
-      "nome": "De Ketelaere",
-      "squadra": "Atalanta",
+      "id": "Romero D.-484",
+      "nome": "Romero D.",
+      "squadra": "Parma",
       "ruolo": "A",
-      "quot": 14
-    },
-    {
-      "id": "Scamacca-484",
-      "nome": "Scamacca",
-      "squadra": "Atalanta",
-      "ruolo": "A",
-      "quot": 14
+      "quot": 15
     },
     {
       "id": "Mendy P.-485",
@@ -3389,51 +3389,51 @@
       "quot": 14
     },
     {
-      "id": "Yildiz-486",
-      "nome": "Yildiz",
-      "squadra": "Juventus",
-      "ruolo": "A",
-      "quot": 14
-    },
-    {
-      "id": "Davis K.-487",
-      "nome": "Davis K.",
-      "squadra": "Udinese",
-      "ruolo": "A",
-      "quot": 14
-    },
-    {
-      "id": "Robinson J.-488",
-      "nome": "Robinson J.",
+      "id": "Mota-486",
+      "nome": "Mota",
       "squadra": "Monza",
       "ruolo": "A",
       "quot": 14
     },
     {
-      "id": "Lontani-489",
+      "id": "Lontani-487",
       "nome": "Lontani",
       "squadra": "Parma",
       "ruolo": "A",
       "quot": 14
     },
     {
-      "id": "Diao-490",
-      "nome": "Diao",
-      "squadra": "Como",
+      "id": "Scamacca-488",
+      "nome": "Scamacca",
+      "squadra": "Atalanta",
       "ruolo": "A",
       "quot": 13
     },
     {
-      "id": "Bonny-491",
+      "id": "Bonny-489",
       "nome": "Bonny",
       "squadra": "Inter",
       "ruolo": "A",
       "quot": 13
     },
     {
-      "id": "Adams A.-492",
-      "nome": "Adams A.",
-      "squadra": "Venezia",
+      "id": "Yildiz-490",
+      "nome": "Yildiz",
+      "squadra": "Juventus",
+      "ruolo": "A",
+      "quot": 13
+    },
+    {
+      "id": "Lang-491",
+      "nome": "Lang",
+      "squadra": "Napoli",
+      "ruolo": "A",
+      "quot": 13
+    },
+    {
+      "id": "Davis K.-492",
+      "nome": "Davis K.",
+      "squadra": "Udinese",
       "ruolo": "A",
       "quot": 13
     },
@@ -3445,16 +3445,16 @@
       "quot": 12
     },
     {
-      "id": "Mota-494",
-      "nome": "Mota",
-      "squadra": "Monza",
+      "id": "Diao-494",
+      "nome": "Diao",
+      "squadra": "Como",
       "ruolo": "A",
       "quot": 12
     },
     {
-      "id": "Lang-495",
-      "nome": "Lang",
-      "squadra": "Napoli",
+      "id": "Adams A.-495",
+      "nome": "Adams A.",
+      "squadra": "Venezia",
       "ruolo": "A",
       "quot": 12
     },
@@ -3463,26 +3463,26 @@
       "nome": "Kulenovic",
       "squadra": "Torino",
       "ruolo": "A",
-      "quot": 12
-    },
-    {
-      "id": "Bowie-497",
-      "nome": "Bowie",
-      "squadra": "Sassuolo",
-      "ruolo": "A",
       "quot": 11
     },
     {
-      "id": "Dovbyk-498",
-      "nome": "Dovbyk",
-      "squadra": "Bologna",
+      "id": "N'Dri-497",
+      "nome": "N'Dri",
+      "squadra": "Lecce",
       "ruolo": "A",
       "quot": 10
     },
     {
-      "id": "N'Dri-499",
-      "nome": "N'Dri",
-      "squadra": "Lecce",
+      "id": "Bowie-498",
+      "nome": "Bowie",
+      "squadra": "Sassuolo",
+      "ruolo": "A",
+      "quot": 10
+    },
+    {
+      "id": "Birligea-499",
+      "nome": "Birligea",
+      "squadra": "Frosinone",
       "ruolo": "A",
       "quot": 10
     },
@@ -3494,30 +3494,30 @@
       "quot": 10
     },
     {
-      "id": "Piccoli-501",
+      "id": "Nzola-501",
+      "nome": "Nzola",
+      "squadra": "Cagliari",
+      "ruolo": "A",
+      "quot": 10
+    },
+    {
+      "id": "Dovbyk-502",
+      "nome": "Dovbyk",
+      "squadra": "Bologna",
+      "ruolo": "A",
+      "quot": 9
+    },
+    {
+      "id": "Piccoli-503",
       "nome": "Piccoli",
       "squadra": "Bologna",
       "ruolo": "A",
       "quot": 9
     },
     {
-      "id": "Fatah-502",
+      "id": "Fatah-504",
       "nome": "Fatah",
       "squadra": "Lecce",
-      "ruolo": "A",
-      "quot": 9
-    },
-    {
-      "id": "Birligea-503",
-      "nome": "Birligea",
-      "squadra": "Frosinone",
-      "ruolo": "A",
-      "quot": 9
-    },
-    {
-      "id": "Nzola-504",
-      "nome": "Nzola",
-      "squadra": "Cagliari",
       "ruolo": "A",
       "quot": 9
     },
@@ -3550,9 +3550,9 @@
       "quot": 8
     },
     {
-      "id": "Colombo-509",
-      "nome": "Colombo",
-      "squadra": "Genoa",
+      "id": "Elphege-509",
+      "nome": "Elphege",
+      "squadra": "Parma",
       "ruolo": "A",
       "quot": 7
     },
@@ -3564,25 +3564,25 @@
       "quot": 7
     },
     {
-      "id": "Gueye-511",
-      "nome": "Gueye",
-      "squadra": "Udinese",
+      "id": "Vitinha O.-511",
+      "nome": "Vitinha O.",
+      "squadra": "Genoa",
       "ruolo": "A",
       "quot": 6
     },
     {
-      "id": "Kevin Carlos-512",
+      "id": "Colombo-512",
+      "nome": "Colombo",
+      "squadra": "Genoa",
+      "ruolo": "A",
+      "quot": 6
+    },
+    {
+      "id": "Kevin Carlos-513",
       "nome": "Kevin Carlos",
       "squadra": "Cagliari",
       "ruolo": "A",
       "quot": 6
-    },
-    {
-      "id": "Vitinha O.-513",
-      "nome": "Vitinha O.",
-      "squadra": "Genoa",
-      "ruolo": "A",
-      "quot": 5
     },
     {
       "id": "Giovane-514",
@@ -3592,16 +3592,16 @@
       "quot": 5
     },
     {
-      "id": "Bobcek-515",
-      "nome": "Bobcek",
-      "squadra": "Frosinone",
+      "id": "Gueye-515",
+      "nome": "Gueye",
+      "squadra": "Udinese",
       "ruolo": "A",
       "quot": 5
     },
     {
-      "id": "Gnonto-516",
-      "nome": "Gnonto",
-      "squadra": "Fiorentina",
+      "id": "Bobcek-516",
+      "nome": "Bobcek",
+      "squadra": "Frosinone",
       "ruolo": "A",
       "quot": 5
     },
@@ -3620,51 +3620,51 @@
       "quot": 4
     },
     {
-      "id": "Lucca-519",
-      "nome": "Lucca",
-      "squadra": "Napoli",
-      "ruolo": "A",
-      "quot": 4
-    },
-    {
-      "id": "Frigan-520",
+      "id": "Frigan-519",
       "nome": "Frigan",
       "squadra": "Parma",
       "ruolo": "A",
       "quot": 4
     },
     {
-      "id": "Elphege-521",
-      "nome": "Elphege",
-      "squadra": "Parma",
+      "id": "Gnonto-520",
+      "nome": "Gnonto",
+      "squadra": "Fiorentina",
       "ruolo": "A",
       "quot": 4
     },
     {
-      "id": "Rrahmani Al.-522",
-      "nome": "Rrahmani Al.",
-      "squadra": "Venezia",
-      "ruolo": "A",
-      "quot": 4
-    },
-    {
-      "id": "Stulic-523",
+      "id": "Stulic-521",
       "nome": "Stulic",
       "squadra": "Lecce",
       "ruolo": "A",
       "quot": 3
     },
     {
-      "id": "Neres-524",
+      "id": "Neres-522",
       "nome": "Neres",
       "squadra": "Napoli",
       "ruolo": "A",
       "quot": 3
     },
     {
-      "id": "Zapata D.-525",
+      "id": "Lucca-523",
+      "nome": "Lucca",
+      "squadra": "Napoli",
+      "ruolo": "A",
+      "quot": 3
+    },
+    {
+      "id": "Zapata D.-524",
       "nome": "Zapata D.",
       "squadra": "Torino",
+      "ruolo": "A",
+      "quot": 3
+    },
+    {
+      "id": "Rrahmani Al.-525",
+      "nome": "Rrahmani Al.",
+      "squadra": "Venezia",
       "ruolo": "A",
       "quot": 3
     },
@@ -3704,37 +3704,37 @@
       "quot": 2
     },
     {
-      "id": "Lauberbach-531",
+      "id": "Bayo V.-531",
+      "nome": "Bayo V.",
+      "squadra": "Udinese",
+      "ruolo": "A",
+      "quot": 2
+    },
+    {
+      "id": "Lauberbach-532",
       "nome": "Lauberbach",
       "squadra": "Venezia",
       "ruolo": "A",
       "quot": 2
     },
     {
-      "id": "Esteban-532",
+      "id": "Esteban-533",
       "nome": "Esteban",
       "squadra": "Lecce",
       "ruolo": "A",
       "quot": 2
     },
     {
-      "id": "Havel-533",
+      "id": "Havel-534",
       "nome": "Havel",
       "squadra": "Genoa",
       "ruolo": "A",
       "quot": 1
     },
     {
-      "id": "Ekhator-534",
+      "id": "Ekhator-535",
       "nome": "Ekhator",
       "squadra": "Juventus",
-      "ruolo": "A",
-      "quot": 1
-    },
-    {
-      "id": "Bayo V.-535",
-      "nome": "Bayo V.",
-      "squadra": "Udinese",
       "ruolo": "A",
       "quot": 1
     },
@@ -3774,7 +3774,7 @@
       "quot": 1
     }
   ],
-  "fetchedAt": "2026-11-17T12:48:37.806Z",
+  "fetchedAt": "2026-11-24T22:24:58.916Z",
   "source": "aggiornamento manuale",
   "count": 539
 }
